@@ -1,0 +1,117 @@
+{
+ "serial": "9dddab12",
+ "collected_at": "2026-11-26T16:58:22+0800",
+ "note": "App 自身 OkHttp；每条前后清 logcat 并轮询；同一会话同一出口",
+ "rows": [
+  {
+   "order": 1,
+   "name": "v3/intro",
+   "method": "GET",
+   "path": "/v3/intro",
+   "status": 200,
+   "rCode": "RET0000",
+   "egress_ip_seen_by_server": "",
+   "rand": "",
+   "body_head": "{\"rCode\":\"RET0000\",\"rMessage\":\"Success\",\"rData\":{\"homeSectionList\":[{\"index\":1,\"footerType\":\"NONE\",\"headerType\":\"NONE\",\"requestUri\":\"/modular/v1/pages/32/home/main\",\"id\":\"TODAY_REC"
+  },
+  {
+   "order": 2,
+   "name": "v3/categories/all",
+   "method": "GET",
+   "path": "/v3/categories/all",
+   "status": 200,
+   "rCode": "RET0000",
+   "egress_ip_seen_by_server": "",
+   "rand": "",
+   "body_head": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\",\"rData\":{\"categoryList\":[{\"type\":\"SHOPPING\",\"id\":\"34647\",\"name\":\"서비스\",\"styledName\":{\"text\":\"서비스\",\"color\":\"#222222\",\"bold\":false,\"size\":13,\"strike"
+  },
+  {
+   "order": 3,
+   "name": "brand-shop",
+   "method": "GET",
+   "path": "/modular/v1/pages/11/products/brand-shop",
+   "status": 200,
+   "rCode": "RET0000",
+   "egress_ip_seen_by_server": "",
+   "rand": "",
+   "body_head": "{\"rCode\":\"RET0000\",\"rMessage\":\"Success\",\"rData\":{\"entityList\":[{\"type\":\"BANNER\",\"entity\":{\"title\":\"나이키\",\"subTitle\":\"BRAND SHOP\",\"viewType\":\"IMAGE_SEARCH_TITLE\",\"style\":{\"width\":360"
+  },
+  {
+   "order": 4,
+   "name": "pdp-2333",
+   "method": "GET",
+   "path": "/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758",
+   "status": 403,
+   "rCode": "RET9999",
+   "egress_ip_seen_by_server": "109.61.127.216",
+   "rand": "32810FC1_21746001_1795683440015_109.61.127.216",
+   "body_head": "{\"rand\":\"32810FC1_21746001_1795683440015_109.61.127.216\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"
+  },
+  {
+   "order": 5,
+   "name": "sdp-atf-ads",
+   "method": "GET",
+   "path": "/modular/v1/pages/47/sdp-atf-ads/9787204758/96218951074",
+   "status": 403,
+   "rCode": "RET9999",
+   "egress_ip_seen_by_server": "109.61.127.216",
+   "rand": "BD5BE8A_84967779_1795683446779_109.61.127.216",
+   "body_head": "{\"rand\":\"BD5BE8A_84967779_1795683446779_109.61.127.216\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"
+  },
+  {
+   "order": 6,
+   "name": "search-home",
+   "method": "GET",
+   "path": "/modular/v1/pages/43/search-home",
+   "status": 403,
+   "rCode": "RET9999",
+   "egress_ip_seen_by_server": "109.61.127.216",
+   "rand": "70BFCCC6_11594795_1795683458618_109.61.127.216",
+   "body_head": "{\"rand\":\"70BFCCC6_11594795_1795683458618_109.61.127.216\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"
+  },
+  {
+   "order": 7,
+   "name": "review-bestReview",
+   "method": "GET",
+   "path": "/v3/review/bestReview",
+   "status": 200,
+   "rCode": "RET0000",
+   "egress_ip_seen_by_server": "",
+   "rand": "",
+   "body_head": "{\"rCode\":\"RET0000\",\"rMessage\":\"Success\",\"rData\":{\"reviews\":{\"content\":[{\"reviewId\":809177492,\"productId\":9126460962,\"itemId\":26849445326,\"vendorItemId\":93860944233,\"orderId\":301001"
+  },
+  {
+   "order": 8,
+   "name": "rating-total-summary",
+   "method": "GET",
+   "path": "/v3/review/rating-total-summary",
+   "status": 200,
+   "rCode": "RET0000",
+   "egress_ip_seen_by_server": "",
+   "rand": "",
+   "body_head": "{\"rCode\":\"RET0000\",\"rMessage\":\"Success\",\"rData\":{\"ratingCount\":39,\"ratingAverage\":4.5,\"ratingScore\":\"4.6\",\"ratingSummaries\":[{\"id\":442665105,\"productId\":9787204758,\"rating\":5,\"coun"
+  },
+  {
+   "order": 9,
+   "name": "plp-search",
+   "method": "GET",
+   "path": "/v3/products/search",
+   "status": 404,
+   "rCode": "RET0400",
+   "egress_ip_seen_by_server": "",
+   "rand": "",
+   "body_head": "{\"rCode\":\"RET0400\",\"rMessage\":\"invalid URL\"}"
+  },
+  {
+   "order": 10,
+   "name": "mweb-vp",
+   "method": "GET",
+   "path": "https://www.coupang.com/vp/products/9787204758",
+   "status": null,
+   "rCode": "",
+   "egress_ip_seen_by_server": "",
+   "rand": "",
+   "body_head": "</HTML>"
+  }
+ ]
+}

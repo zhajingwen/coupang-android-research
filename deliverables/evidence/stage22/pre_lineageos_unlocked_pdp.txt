@@ -1,0 +1,5 @@
+URL    : https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?vendorItemId=96218951074&useNewAPIConvention=true&responseType=FLATTENED
+STATUS : 403
+BODY   : {"rand":"DF094A5E_11383858_1795695741667_109.61.127.216","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+
+❌ 403 rand —— 仍是 Coupang WAF 的「访问风险」拒绝（真机 App 同样被拒）。换出口网络后重跑本脚本即可。

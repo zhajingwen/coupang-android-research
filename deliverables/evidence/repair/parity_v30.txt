@@ -1,0 +1,6 @@
+res 条目: 官方 8171 / 目标 8171
+资源被改动 (1):
+    res/xml/network_security_config.xml
+resources.arsc STORED 合规: True
+dex 数量: 26   META-INF/services 条目: 10
+RESULT: PASS

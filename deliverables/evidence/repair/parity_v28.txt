@@ -1,0 +1,7 @@
+res 条目: 官方 8171 / 目标 8171
+资源缺失 (534):
+资源多余 (534):
+资源被改动 (7460):
+resources.arsc STORED 合规: True
+dex 数量: 26   META-INF/services 条目: 10
+RESULT: FAIL

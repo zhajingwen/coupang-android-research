@@ -1,0 +1,8 @@
+[ro.boot.flash.locked]: [0]
+[ro.boot.verifiedbootstate]: [orange]
+[ro.build.fingerprint]: [Xiaomi/dipper/dipper:10/QKQ1.190828.002/V12.0.3.0.QEAMIXM:user/release-keys]
+[ro.build.tags]: [release-keys]
+[ro.build.type]: [user]
+[ro.build.version.release]: [10]
+[ro.debuggable]: [0]
+[ro.product.model]: [MI 8]

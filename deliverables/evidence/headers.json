@@ -1,0 +1,21 @@
+{
+ "x-timestamp": "1795599544056",
+ "coupang-app": "COUPANG|Android|15|9.5.1||null|3f43ef46-530f-3c0e-ae4d-481e86a909c1|Y|MI 8|3f43ef46530f8c0e2e4d481e86a909c1|7628e7f6-a468-43ee-84ac-e97a7e12d70c|XXHDPI|17955959376127336724962||0||wifi|-1|||Asia/Shanghai|bdda480cf51e40b5903ca3de03d900b0093aa771||1080|420|-1|1.0|true",
+ "x-coupang-font-scale": "1.0",
+ "run-mode": "production",
+ "x-coupang-app-request": "true",
+ "baggage": "enable-upstream-tti-info=true",
+ "x-cp-app-req-time": "1795595944883",
+ "x-view-name": "/home",
+ "x-coupang-target-market": "KR",
+ "x-coupang-app-name": "coupang",
+ "x-cp-app-id": "com.coupang.mobile",
+ "x-cmg-dco": "1792550221000|411|1.0",
+ "x-coupang-origin-region": "KR",
+ "x-signature": "bad6c5210547673cb973e05c196ef504c1eb5cf95fe2b54019e94e3f7bf1da4a",
+ "x-coupang-accept-language": "en-US",
+ "x-trace-ix-id": "0000074a-be30-3996-261a-e9c7ce71858c",
+ "user-agent": "Dalvik/2.1.0 (Linux; U; Android 15; MI 8 Build/BP1A.250505.005)",
+ "traceparent": "00-8413e3c48415f674c3fc5ea19504fe28-6f15cb8d51bc6434-00",
+ "x-cp-s": "YzE9MSZjMj0xLjAuMSZjMz0xNzk1NTk1OTQ0ODk3JmM0PSZjNT1jb20uY291cGFuZy5tb2JpbGUmYzY9OS41LjEmYzc9JmM4PTFrODh0bmd1MSZjOT0xMSZzMT1QZitpVTdoNXN0NHZKQUYySGZxTkRYNnJSdUwrTXAyTzNJYlJldXNEZCtrPSZzMj0xLjAuMA=="
+}

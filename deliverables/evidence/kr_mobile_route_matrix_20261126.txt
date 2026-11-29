@@ -1,0 +1,16 @@
+实验：干净韩国移动 IP 下的路由准入矩阵（同仪器 probe_pristine30，仅换出口 IP）
+时间：2026-11-26 19:31-19:33 (UTC+8)
+代理：quantumproxies KR mobile (type-mobile), 经本地中继+adb reverse
+
+基线 A — 出口 G-Core 机房 109.61.127.216：
+  SDP endpoints/2333/.../products  -> 403 {"rand":"...109.61.127.216","rCode":"RET9999"}
+
+实验 B — 出口 KR 移动 106.101.10.151 (SK/LG/KT 段, mobile:true, proxy:false)：
+  SDP endpoints/2333/.../products  -> 403 {"rand":"...106.101.10.151","rCode":"RET9999"}  (复现2次)
+  pages/11/products/brand-shop     -> 200 RET0000 (나이키 真实数据)
+  v3/intro                         -> 200 RET0000 (真实 homeSectionList)
+
+结论：干净 KR 移动 IP 下 200/403 按路由并存。SDP 403 与出口 IP 无关 → H1(IP/地区信誉) 证伪。
+且同一未解锁/自签名客户端对 intro/brand-shop 拿到 200 → 设备"硬件证明信任档"(H2/STAGE19) 也不成立
+（若是设备证明门，该客户端连 intro/brand-shop 都该被拒）。SDP 家族是按路由的门，
+最可能是"登录态/会话"或"完整 feed-context 参数"，非 IP、非设备证明。

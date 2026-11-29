@@ -1,0 +1,24 @@
+{
+ "url": "https://cmapi.coupang.com/modular/v1/pages/32/home/main?apiCall=true",
+ "h": {
+  "coupang-app": "COUPANG|Android|15|9.5.1||dVR-Zb92Tp-79SNAvNXZwo:APA91bEBMCNsot_w20ln7LNfLFJhS8XAu0LD2Q2uXkOCkuOIxm-6Vcuc_Po6GWWUXBi1jjPJelcmzeF9woGk-1lO-jI3-ksqwmuV0ci_ZPK3-DIxbByO5sA|78bcbba1-2fd2-347c-9f54-09e9fe69f080|Y|MI 8|78bcbba12fd2c47c9f5409e9fe69f080|7628e7f6-a468-43ee-84ac-e97a7e12d70c|XXHDPI|17956205302139971905220||0||wifi|-1|||Asia/Shanghai|1e76824b89814785ae3d17c600776ac878a2c780||1080|420|-1|1.0|true",
+  "X-COUPANG-FONT-SCALE": "1.0",
+  "run-mode": "production",
+  "X-COUPANG-APP-REQUEST": "true",
+  "baggage": "enable-upstream-tti-info=true",
+  "x-cp-app-req-time": "1795659764451",
+  "X-COUPANG-TARGET-MARKET": "KR",
+  "X-COUPANG-APP-NAME": "coupang",
+  "X-CP-APP-ID": "com.coupang.mobile",
+  "X-CMG-DCO": "1792550221000|411|1.0",
+  "X-COUPANG-ORIGIN-REGION": "KR",
+  "X-Signature": "0c06ecd469a00ef7e7a7e4d11b95a9056ded7a6553a9950bb326a525679e6cd2",
+  "X-COUPANG-ACCEPT-LANGUAGE": "en-US",
+  "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 15; MI 8 Build/BP1A.250505.005)",
+  "Host": "cmapi.coupang.com",
+  "Connection": "Keep-Alive",
+  "Accept-Encoding": "gzip",
+  "traceparent": "00-eaf1cdb06dc2903870ba18839806c5f6-5c007f2d070353df-00",
+  "x-cp-s": "YzE9MSZjMj0xLjAuMSZjMz0xNzk1NjU5NzY0NDU4JmM0PUlyemVxb1kyenVVRXBYOG5yeTdmb28zdU1udHVlS3JIVnpQbGxXeVlBbjEzemZ1R2xGT2g3dW1GdndDWjM2bmVDTUFFbjdhdzJiVU5pcWtOZlA1UkhnOEVjMHdUWC9oc0huRXhkYTByREZJL0txTGE5R2VNbkNVOVZkdCtJdHJQeE9JTjVlL3JOWkN4RkszNjlUMlpvcGVqY015Q2J0cWRRSDJLJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVNcGtNcm9WamdEWTJNT1hqVWx1VGxRcEROSm00cnZVdzM4Nk9wRURvaDlFdFRObUQ5VkJuN05jWXJrcnA1cVJoYWVqK3ZlVkJ6RlU1aWh3a0tGbWdSQT09JmM4PTFrOGFxajRuYSZjOT0zJnMxPXVXb2ZXSlhhb2lYNTl5WTgrSjU2SnJvRXNWS1UwNkFsNHlXYlFaTUZkNWM9JnMyPTEuMS4zJnMzPWZuQ1hIQWhRVnNFPSZzNT13UDIyeHZTMnE3cnEmczY9QVVwVXhOSEtDUXQ3MlVQQ1Z5bHo0VGM4VmtSWmRKQU1sbUVKVVV2WE5IQlJhQllmcWgwZFZ2YTI5aG1sSWtCSXZXSGRIOTVQYmVJNC8zb0VsSENzUkNjPQ=="
+ }
+}

@@ -1,0 +1,39 @@
+218.52.200.62:1080|socks5h|SK Broadband Co Ltd|{"country":"Japan","query":"37.19.205.185"}
+158.247.216.192:7777|socks4a|The Constant Company, |
+119.28.155.151:3128|http|ComsenzNet|
+43.155.128.61:1080|socks5h|Shenzhen Tencent Compu|{"country":"South Korea","query":"43.155.128.61"}
+125.135.163.211:3120|http|KORNET|
+125.130.120.93:1080|socks5h|Korea Telecom|
+219.249.37.107:8380|http|SK Broadband Co Ltd|
+222.102.194.158:1111|socks5h|Korea Telecom|
+134.185.108.49:20002|socks5h|Oracle Corporation|
+175.215.147.9:3120|http|Korea Telecom|
+121.146.168.97:3080|http|Korea Telecom|
+182.231.145.236:1080|socks5h|LG POWERCOMM|
+43.155.203.19:3128|http|Shenzhen Tencent Compu|
+221.161.204.152:3016|http|Korea Telecom|
+58.229.240.204:9050|socks5h|SK Broadband Co Ltd|
+119.28.233.241:3128|http|ComsenzNet|{"country":"South Korea","query":"119.28.233.241"}
+175.215.145.203:3072|http|Korea Telecom|
+183.104.30.49:3152|http|Korea Telecom|
+43.155.130.224:443|socks4a|Shenzhen Tencent Compu|
+175.215.192.100:3020|http|Korea Telecom|
+43.108.46.4:9050|socks5h|Alibaba (US) Technolog|
+175.215.147.63:3084|http|Korea Telecom|
+43.128.140.213:1080|socks5h|Shenzhen Tencent Compu|
+152.67.221.233:8008|socks5h|Oracle Corporation|
+43.155.143.227:1080|socks5h|Shenzhen Tencent Compu|{"country":"South Korea","query":"43.155.143.227"}
+39.112.232.72:8080|http|SK Broadband Co Ltd|
+211.197.173.196:3064|http|Korea Telecom|
+221.156.27.160:3156|http|Korea Telecom|
+221.141.140.132:8118|http|SK Broadband Co Ltd|
+175.215.192.34:3184|http|Korea Telecom|
+146.56.158.84:22222|socks5h|Oracle Corporation|
+14.34.180.21:38157|http|Korea Telecom|
+8.213.128.6:5566|socks5h|Alibaba (US) Technolog|
+119.28.234.212:1080|socks5h|ComsenzNet|
+58.235.170.51:5678|socks4a|SK Broadband Co Ltd|
+43.155.222.216:3128|http|Shenzhen Tencent Compu|
+125.135.190.164:3176|http|Korea Telecom|
+61.111.251.68:80|http|Sejong Networks|{"country":"South Korea","query":"61.111.251.68"}
+DONE

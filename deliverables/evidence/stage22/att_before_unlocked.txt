@@ -1,0 +1,22 @@
+=== ATTPROBE start Thu Nov 26 20:17:27 GMT+08:00 2026 ===
+android=15 sdk=35 model=MI 8 fingerprint=Xiaomi/dipper/dipper:8.1.0/OPM1.171019.011/V9.5.5.0.OEAMIFA:user/release-keys
+challenge=coupang-preflight-1795695447
+key generated: coupang_att_probe
+chain length=4
+--- cert[0] subject=CN=Android Keystore Key issuer=2.5.4.12=#0c03544545,2.5.4.5=#131064663039363561626363646436326665
+    KeyDescription extension present, 245 bytes
+    tag0x10 len=239 0201020A01010201030A0101041C636F7570616E672D707265666C696768742D313739353639353434370400304EBF85...
+  [KeyDescription]
+    attestationVersion = 2
+    attestationSecurityLevel = 1 (TrustedEnvironment(TEE))
+    keymasterVersion = 3
+    keymasterSecurityLevel = 1 (TrustedEnvironment(TEE))
+    attestationChallenge = "coupang-preflight-1795695447"
+    RootOfTrust found at offset 178, content 42B
+      verifiedBootKey   = D5A45BFFE65EF500725B4BC16E60BA39910D364324F702BE75ED825C1C78A50C
+      deviceLocked      = false  (raw 00)
+      verifiedBootState = 2 (Unverified(orange))
+--- cert[1] subject=2.5.4.12=#0c03544545,2.5.4.5=#131064663039363561626363646436326665 issuer=2.5.4.12=#0c03544545,2.5.4.5=#131035343463313465313264633832306633
+--- cert[2] subject=2.5.4.12=#0c03544545,2.5.4.5=#131035343463313465313264633832306633 issuer=2.5.4.5=#131066393230303965383533623662303435
+--- cert[3] subject=2.5.4.5=#131066393230303965383533623662303435 issuer=2.5.4.5=#131066393230303965383533623662303435
+=== ATTPROBE end ===

@@ -1,0 +1,158 @@
+[
+ [
+  "pages/32/home/main?apiCall=true",
+  "首页首屏文档",
+  "200 / 137 KB",
+  "✅ OPEN"
+ ],
+ [
+  "pages/32/home/main?curPage=2&nextPageKey=…",
+  "首页第 2 页（翻页）",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "endpoints/10102/api/v1/home/category",
+  "首页类目",
+  "200 / 8.6 KB",
+  "✅ OPEN"
+ ],
+ [
+  "v3/categories/all",
+  "类目树（全量，含 237 个 requestUri）",
+  "200 / 167 KB",
+  "✅ OPEN"
+ ],
+ [
+  "v3/categories/home?treeNavigateType=V2",
+  "类目首页（App 实际调用）",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "endpoints/112234/variable-templates",
+  "模板注册表",
+  "200 / 3 MB",
+  "✅ OPEN"
+ ],
+ [
+  "v3/cart/itemCount/withSubscribeCart",
+  "购物车计数",
+  "200",
+  "✅ OPEN"
+ ],
+ [
+  "endpoints/2338/sdp/…/option-list",
+  "PDP 选项列表",
+  "200（RET9999）",
+  "⚠️ 参数"
+ ],
+ [
+  "endpoints/2351/2352/2353/2355",
+  "PDP 服饰/选项子块",
+  "200（空）",
+  "⚠️ 参数"
+ ],
+ [
+  "endpoints/2333/sdp/v2/platform/products/{id}",
+  "**PDP 主文档**",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "endpoints/2334 / 2335 / 12386 / 2356",
+  "PDP 单品 / handlebar / 即时选项 / 加购",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "pages/43/search-home",
+  "搜索首页",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "endpoints/12384/api/v1/viewer/search",
+  "直播搜索（非商品搜索）",
+  "200 (RET9999)",
+  "⚠️ 参数"
+ ],
+ [
+  "v3/products?keyword=…",
+  "搜索列表",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "endpoints/12994/v1/autocomplete",
+  "自动补全",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "endpoints/12839/v2/querysuggestion",
+  "查询建议",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "v3/hot-keywords",
+  "热搜词",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "v3/products/components/{categoryId}",
+  "类目 PLP（组件）",
+  "200 但 totalCount=0",
+  "⚠️ 需 params/type"
+ ],
+ [
+  "pages/49/rlp/landing",
+  "RLP 落地页 A",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "pages/10103/rlp/landing",
+  "RLP 落地页 B",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "pages/54/rdp/landing",
+  "RDP 落地页",
+  "200（空）",
+  "⚠️ 参数"
+ ],
+ [
+  "endpoints/12730/search-home/banner",
+  "搜索页 banner",
+  "403 rand",
+  "❌ 网关"
+ ],
+ [
+  "endpoints/901/mlp/mlgw/v1/modules/paged-reco-feeds",
+  "推荐 feed",
+  "200（仅 SCHEME_INFO）",
+  "⚠️ 参数"
+ ],
+ [
+  "endpoints/598/discovery-feed/items",
+  "发现流",
+  "200（需 continuationToken）",
+  "⚠️ 参数"
+ ],
+ [
+  "endpoints/26/recommended-keywords/list",
+  "推荐关键词",
+  "200（需 recentKeywords）",
+  "⚠️ 参数"
+ ],
+ [
+  "endpoints/125722/v3/products/wish-list/you-may-like",
+  "猜你喜欢",
+  "200（空，需登录）",
+  "⚠️ 参数"
+ ]
+]

@@ -1,0 +1,34 @@
+libcdssdk.so 设备安全 SDK —— 硬件证明机制确认（基于运行时解密常量表）
+时间：2026-11-26 19:50 (UTC+8)
+来源：/Users/test/Downloads/vmp-research-dsh/work/coupang/deliverables/evidence/decrypted_strings.txt（2286 条运行时解密常量；这些常量是代码运行时解密才出现 → 被实际调用，非死串）
+SHA256(libcdssdk.so arm64) = 2f11e56fd8ff262ffa2fc06e282730ce19561bc79b8a3115d0804510dcf1628f
+
+A. 硬件密钥证明全链（Android KeyStore Attestation）：
+   android/security/keystore/KeyGenParameterSpec$Builder
+   setAttestationChallenge([B)            ← 向 TEE 申请带 challenge 的硬件证明证书
+   setIsStrongBoxBacked(Z)                ← StrongBox 安全芯片
+   java/security/KeyStore
+   KeyAttestation_default / KeyAttestation_strongbox
+   android.hardware.strongbox_keystore
+   ro.boot.verifiedbootstate              ← 同时也读这个可被 ROM 伪造的属性
+
+B. root/篡改/框架/模拟器检测（节选，全表几十条）：
+   Magisk: /data/adb/magisk, /sbin/.magisk, /system/etc/init/magisk.rc ...
+   KernelSU: /data/adb/ksu/bin/ksud, /metadata/ksu ...
+   su: /system/xbin/su, /system/bin/su, /vendor/bin/su, /su/bin/su ...(20+)
+   Xposed/Hook: zygisk_lsposed, riru_edxposed, riru_lsposed, taichi, dreamland
+   模拟器: /sys/fs/selinux/booleans/in_qemu, camera2 CameraCharacteristics
+
+结论：
+- libcdssdk.so 是 Coupang 的设备完整性/反篡改 SDK，确实实现**硬件密钥证明**（setAttestationChallenge
+  + StrongBox）+ 读启动态 + 全面 root/hook/模拟器检测。STAGE19 的机制由此从"静态猜测"升级为
+  "SDK 内已确认的能力"。
+- 关键：硬件证明证书里的 verifiedBootState 由 TEE/keymaster 固化，**ROM 伪造 getprop 改不了它**。
+  本机 getprop=green 是伪造（LineageOS+flash.locked=1 物理矛盾），但 setAttestationChallenge 产出的
+  证书会携带真实的"已解锁"状态上送服务器 → 高价值路由(SDP/搜索)被拒 403 RET9999；
+  低价值路由(intro/brand-shop)不要求硬件证明 → 200。
+
+未直接捕获（受工具限制，非结论缺口）：
+- 未在被拦请求里抓到 attestation 报文本体；未把设备切回真锁态看 403→200。
+  原因：本机无 JDK/aapt2/apksigner（无法编译签名 attestation 探针 APK），无 Ghidra/Hopper/IDA（无法静态反汇编 .so），
+  探针包非 debuggable 且设备未 root（无法 Frida 动态 hook）。这两点需真锁态零售机或带 JDK 的环境闭环。

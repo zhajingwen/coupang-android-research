@@ -1,0 +1,46 @@
+# ===== 反编译 / 解包产物（可重新生成，约 1.8G、17 万文件）=====
+workspace/full_dec/
+workspace/jadx_out/
+workspace/jadx10/
+workspace/jadx10f/
+workspace/libs/
+workspace/libs_all/
+
+# ===== Android 二进制包 =====
+*.apk
+*.apks
+*.xapk
+*.aab
+*.dex
+*.odex
+*.vdex
+*.oat
+*.art
+*.so
+*.arsc
+*.idsig
+*.jar
+
+# ===== 压缩包 =====
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.gz
+
+# ===== 抓包 / 转储 =====
+*.mitm
+*.pcap
+*.pcapng
+*.har
+*.pmz
+captures/caps/bodies/
+
+# ===== 系统 / 编辑器 =====
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+.vscode/

@@ -1,0 +1,6 @@
+11-27 18:17:51.528  5959  6007 E CPDUMP  : {"rand":"1BDD4C52_03489210_1795774671485_110.70.51.17","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:17:51.529  5959  6007 E Volley  : [74] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/pr
+11-27 18:17:52.149  5959  6008 E CPDUMP  : {"rand":"FDFB3224_99808612_1795774671591_110.70.51.17","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:17:52.149  5959  6007 E CPDUMP  : {"rand":"DD334E53_70598199_1795774672106_110.70.51.17","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:17:52.150  5959  6008 E Volley  : [75] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0
+11-27 18:17:52.150  5959  6007 E Volley  : [74] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/pr

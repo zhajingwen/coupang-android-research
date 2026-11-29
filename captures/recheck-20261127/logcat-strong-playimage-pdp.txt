@@ -1,0 +1,501 @@
+--------- beginning of main
+11-27 18:17:50.801  5959  6064 D EGL_emulation: app_time_stats: avg=999.62ms min=990.43ms max=1008.80ms count=2
+11-27 18:17:50.857   377   457 D audioserver: FGS Logger Transaction failed
+11-27 18:17:50.857   377   457 D audioserver: -129
+11-27 18:17:50.864   377   474 D AudioFlinger: mixer(0xb400007798203930) throttle end: throttle time(33)
+11-27 18:17:50.870  1815  7327 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/2994c4629cb8ecbe8d1fae1a74c8ee788d9d9c96
+11-27 18:17:50.870  1815  7327 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/2994c4629cb8ecbe8d1fae1a74c8ee788d9d9c96)
+11-27 18:17:50.890  5959  6007 E CPNET   : REQ https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882
+11-27 18:17:50.891  5959  6007 E CPNET   : HDR X-Timestamp: 1795778268764
+11-27 18:17:50.891  5959  6007 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:50.891  5959  6007 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:50.891  5959  6007 E CPNET   : run-mode: production
+11-27 18:17:50.891  5959  6007 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:17:50.891  5959  6007 E CPNET   : baggage: enable-upstream-tti-info=true
+11-27 18:17:50.891  5959  6007 E CPNET   : x-cp-app-req-time: 1795774670887
+11-27 18:17:50.891  5959  6007 E CPNET   : x-view-name: /home
+11-27 18:17:50.891  5959  6007 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:50.891  5959  6007 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:17:50.891  5959  6007 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:50.891  5959  6007 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:50.891  5959  6007 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:50.891  5959  6007 E CPNET   : X-Signature: 2bdfa78aea9761cecfb14f2da375fb06735a813661bdf8fbe57ae6a0c11d3746
+11-27 18:17:50.891  5959  6007 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:50.891  5959  6007 E CPNET   : X-Trace-Ix-ID: 00000027-35ba-211b-0a8b-412d5c3ca54b
+11-27 18:17:50.891  5959  6007 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:50.892  5959  6007 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882
+11-27 18:17:50.893  5959  6007 E CPWIRE  : WIRE GET https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882 |HDR| X-Timestamp: 1795778268764
+11-27 18:17:50.893  5959  6007 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:50.893  5959  6007 E CPWIRE  : run-mode: production
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:17:50.893  5959  6007 E CPWIRE  : baggage: enable-upstream-tti-info=true
+11-27 18:17:50.893  5959  6007 E CPWIRE  : x-cp-app-req-time: 1795774670887
+11-27 18:17:50.893  5959  6007 E CPWIRE  : x-view-name: /home
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-Signature: 2bdfa78aea9761cecfb14f2da375fb06735a813661bdf8fbe57ae6a0c11d3746
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:50.893  5959  6007 E CPWIRE  : X-Trace-Ix-ID: 00000027-35ba-211b-0a8b-412d5c3ca54b
+11-27 18:17:50.893  5959  6007 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:50.893  5959  6007 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:17:50.893  5959  6007 E CPWIRE  : Connection: Keep-Alive
+11-27 18:17:50.893  5959  6007 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:17:50.893  5959  6007 E CPWIRE  : traceparent: 00-d9734000a05b93e2255af169df401f7b-6fc3a91508cdb55f-00
+11-27 18:17:50.893  5959  6007 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1Nzc0NjcwODkyJmM0PXhvbXE5SjBsV0gydTJQK0RtOWlySGs1VzBkWkVyMkNweklrWCsrcDdTOG5FTERyWGFqRXVoS0NkcWd6VE9NSHVOTjJMMUptWGNRWm1XTTl4YkF5N1NpZlA1c1ROL0ovYXQyNEJSU2cwRTZvR2xmbFJEeXJZL0p1ZndwRlRiU2JCK3AxOXVaaWU1QytsdmVuRFU0UGFzamdtMU5FRjlnMHFxOFpHJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVwWkJDdFJEKzNUNnZISXlyYk4vSWZwY1ExNm1VZmJGeUJFS1N2L0JjcUVYRUVVS0VsSWJGYTVlK2Myc0EwYUt3bWlhRTNDUUtiTDkwWkFWTGJlZEpvdz09JmM4PTFrOGU4NXExYyZjOT01MCZzMT1OZjFFUnE3M0YzY3N0YVVrN2lDSWFUL1psM2k1eTR1NllkbGVJbXdFZVNzPSZzMj0xLjEuMCZzMz1pL3BPVFMyR1B0UT0mczY9QVI2b0EwQ01vYWp6SWxkYmNMTHFQR1VZdm5kK2F6VGNJRG9jQVVTOWJPS0trZWpnMW91U2RldTI5aG1sSWtCSXZUYlNORHduTzZnM0hmbmNpM3ErdDFBPQ==
+--------- beginning of system
+11-27 18:17:50.902   518   575 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1080x2340 ROTATION_0}
+11-27 18:17:50.903   518   575 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=coupang://deeplink/... pkg=com.coupang.mobile cmp=com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity (has extras)} with LAUNCH_MULTIPLE from uid 10190 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+11-27 18:17:50.903   856   927 V WindowManagerShell: Transition requested: android.os.BinderProxy@dcb4a23 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.coupang.mobile/.activity.SplashActivity } baseActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.home.presentation.view.MainActivity} topActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity} origActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.activity.SplashActivity} realActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.home.presentation.view.MainActivity} numActivities=2 lastActiveTime=168429 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@a376b20} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{6fc8cd9 com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-27 18:17:50.934   518   575 D OomAdjuster: Not killing cached processes
+11-27 18:17:50.934  5602  5602 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-27 18:17:50.935  5602  5602 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-27 18:17:50.935   380   380 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-27 18:17:51.000  5959  6008 E CPNET   : REQ https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:17:51.000  5959  6008 E CPNET   : HDR X-Timestamp: 1795778268875
+11-27 18:17:51.000  5959  6008 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:51.000  5959  6008 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:51.000  5959  6008 E CPNET   : run-mode: production
+11-27 18:17:51.000  5959  6008 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:17:51.000  5959  6008 E CPNET   : x-cp-app-req-time: 1795774670999
+11-27 18:17:51.000  5959  6008 E CPNET   : x-view-name: /pdp
+11-27 18:17:51.000  5959  6008 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:51.000  5959  6008 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:17:51.000  5959  6008 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:51.000  5959  6008 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:51.000  5959  6008 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:51.000  5959  6008 E CPNET   : X-Signature: 413d7ea9ba53f4193f54c6611ec7a62b5a55347353b08035dcfbf03b4df94f86
+11-27 18:17:51.000  5959  6008 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:51.000  5959  6008 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:51.003  5959  6008 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:17:51.004  5959  6008 E CPWIRE  : WIRE GET https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED |HDR| X-Timestamp: 1795778268875
+11-27 18:17:51.004  5959  6008 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:51.004  5959  6008 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:51.004  5959  6008 E CPWIRE  : run-mode: production
+11-27 18:17:51.004  5959  6008 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:17:51.004  5959  6008 E CPWIRE  : x-cp-app-req-time: 1795774670999
+11-27 18:17:51.004  5959  6008 E CPWIRE  : x-view-name: /pdp
+11-27 18:17:51.004  5959  6008 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:51.004  5959  6008 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:17:51.004  5959  6008 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:51.004  5959  6008 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:51.004  5959  6008 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:51.004  5959  6008 E CPWIRE  : X-Signature: 413d7ea9ba53f4193f54c6611ec7a62b5a55347353b08035dcfbf03b4df94f86
+11-27 18:17:51.004  5959  6008 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:51.004  5959  6008 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:51.004  5959  6008 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:17:51.004  5959  6008 E CPWIRE  : Connection: Keep-Alive
+11-27 18:17:51.004  5959  6008 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:17:51.004  5959  6008 E CPWIRE  : traceparent: 00-c8523f5040fd18127fcf7f376ecf1f4a-f1f8a76c640bb1c6-00
+11-27 18:17:51.004  5959  6008 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1Nzc0NjcxMDAzJmM0PXhvbXE5SjBsV0gydTJQK0RtOWlySGs1VzBkWkVyMkNweklrWCsrcDdTOG5FTERyWGFqRXVoS0NkcWd6VE9NSHVOTjJMMUptWGNRWm1XTTl4YkF5N1NpZlA1c1ROL0ovYXQyNEJSU2cwRTZvR2xmbFJEeXJZL0p1ZndwRlRiU2JCK3AxOXVaaWU1QytsdmVuRFU0UGFzamdtMU5FRjlnMHFxOFpHJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVwWkJDdFJEKzNUNnZISXlyYk4vSWZwY1ExNm1VZmJGeUJFS1N2L0JjcUVYRUVVS0VsSWJGYTVlK2Myc0EwYUt3bWlhRTNDUUtiTDkwWkFWTGJlZEpvdz09JmM4PTFrOGU4NXE0ciZjOT01MSZzMT1tV1BOOGNSVDRNbHlmV0Jwa255QzBIYkRSRW5EdlpOOHoxSnl2TkxhdmRvPSZzMj0xLjEuMCZzMz0vQWFnTUwwZ1R2Yz0mczY9QVgvNTZBQmswTFpVSUQvSGtpUk01QkxxbzI2YXBYYk9iVzZVWHFoYmgzVzF2Y1RNK3FlK1djZTI5aG1sSWtCSXZic0JTdFNtSWd6WlhyUUt6a0pQUk44PQ==
+11-27 18:17:51.023   377   474 D audioserver: FGS Logger Transaction failed
+11-27 18:17:51.023   377   474 D audioserver: -129
+11-27 18:17:51.025  5959  5967 I .coupang.mobile: Background concurrent copying GC freed 545447(25MB) AllocSpace objects, 128(6008KB) LOS objects, 34% free, 46MB/70MB, paused 711us,179us total 133.635ms
+11-27 18:17:51.032  5959  5969 W System  : A resource failed to call end. 
+11-27 18:17:51.037  5959  5959 E ConstraintLayout: layout_constraintWidth_default="wrap" is deprecated.
+11-27 18:17:51.037  5959  5959 E ConstraintLayout: Use layout_width="WRAP_CONTENT" and layout_constrainedWidth="true" instead.
+11-27 18:17:51.038  5959  5959 E ThemeUtils: View class com.airbnb.lottie.LottieAnimationView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:17:51.039  5959  5959 E ThemeUtils: View class com.coupang.mobile.commonui.rds.animation.AnimatedTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:17:51.050  5959  7470 W LOTTIE  : Lottie doesn't support layer effects. If you are using them for  fills, strokes, trim paths etc. then try adding them directly as contents  in your shape. Found: []
+11-27 18:17:51.051  5959  5959 E ThemeUtils: View class com.coupang.mobile.rds.parts.Dropdown is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:17:51.056  5959  5959 E ThemeUtils: View class com.coupang.mobile.domain.sdp.presentation.view.widget.translatefeedback.ClearableEditText is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:17:51.081   518   575 D ConnectivityService: requestNetwork for uid/pid:10190/5959 activeRequest: null callbackRequest: 167 [NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.coupang.mobile UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+11-27 18:17:51.082   518   778 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.coupang.mobile UnderlyingNetworks: Null] ]
+11-27 18:17:51.082   518   778 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.coupang.mobile UnderlyingNetworks: Null] ]
+11-27 18:17:51.082   518   778 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.coupang.mobile UnderlyingNetworks: Null] ]
+11-27 18:17:51.082   518   778 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10190 RequestorUid: 10190 RequestorPkg: com.coupang.mobile UnderlyingNetworks: Null] ]
+11-27 18:17:51.082   518   785 D ConnectivityService: NetReassign [168 : null → 101] [c 1] [a 0] [i 0]
+11-27 18:17:51.083   518   785 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 0]
+11-27 18:17:51.096  5959  5959 W Thread-37: type=1400 audit(0.0:2543): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532019 scontext=u:r:untrusted_app:s0:c190,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.coupang.mobile
+11-27 18:17:51.096  5959  5959 W Thread-37: type=1400 audit(0.0:2544): avc:  denied  { read } for  name="tcp6" dev="proc" ino=4026532102 scontext=u:r:untrusted_app:s0:c190,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.coupang.mobile
+11-27 18:17:51.109  4571  4673 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554232
+11-27 18:17:51.110  5959  5959 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:17:51.112  5959  5959 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-27 18:17:51.112  5959  5959 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-27 18:17:51.119  4571  6198 D cevx    : Starting download: https://c.tenor.com/KWSi_2egDKAAAAAk/tenor.gif
+11-27 18:17:51.119  4571  6198 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/KWSi_2egDKAAAAAk/tenor.gif)
+11-27 18:17:51.136  5959  5959 D CompatibilityChangeReporter: Compat change id reported: 193247900; UID 10190; state: ENABLED
+11-27 18:17:51.151   518  2345 D CoreBackPreview: Window{d5a822c u0 com.coupang.mobile/com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@283fb71, mPriority=0, mIsAnimationCallback=false}
+11-27 18:17:51.179  5959  5959 W Glide   : Load failed for [null] with dimensions [348x348]
+11-27 18:17:51.179  5959  5959 W Glide   : class com.bumptech.glide.load.engine.GlideException: Received null model
+11-27 18:17:51.184  5959  6064 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-27 18:17:51.224   518   534 I ActivityTaskManager: Displayed com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity for user 0: +331ms
+11-27 18:17:51.224   518   534 V WindowManager: Sent Transition #20 createdAt=11-27 18:17:50.894 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.coupang.mobile/.activity.SplashActivity } baseActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.home.presentation.view.MainActivity} topActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity} origActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.activity.SplashActivity} realActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.home.presentation.view.MainActivity} numActivities=2 lastActiveTime=168429 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{8ebfdc9 Task{db14741 #8 type=standard A=10190:com.coupang.mobile}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{128eac4 com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-27 18:17:51.224   518   534 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-27 18:17:51.224   518   534 V WindowManager:     info={id=20 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{861e2ef u0 com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity)/@0x334ad56 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{350776c u0 com.coupang.mobile/.activity.SplashActivity)/@0x30e846e sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+11-27 18:17:51.225   856   927 V WindowManagerShell: onTransitionReady android.os.BinderProxy@dcb4a23: {id=20 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{861e2ef u0 com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity)/@0x548469e sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{350776c u0 com.coupang.mobile/.activity.SplashActivity)/@0x17e657f sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+11-27 18:17:51.226   856   927 V WindowManagerShell: Playing animation for (#20)android.os.BinderProxy@dcb4a23@0
+11-27 18:17:51.226   856   927 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@625c3f0
+11-27 18:17:51.226   856   927 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@b67bd69
+11-27 18:17:51.226   856   927 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@f17d3ee
+11-27 18:17:51.226   856   927 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@7cbf08f
+11-27 18:17:51.226   856   927 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-27 18:17:51.226   856   927 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@2bb2f1c
+11-27 18:17:51.226   856   927 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@db5c725
+11-27 18:17:51.226   856   927 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@4b140fa
+11-27 18:17:51.226   856   927 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=20 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{861e2ef u0 com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity)/@0x548469e sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{350776c u0 com.coupang.mobile/.activity.SplashActivity)/@0x17e657f sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+11-27 18:17:51.226   856   927 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@8f987ea, appThread = android.app.IApplicationThread$Stub$Proxy@2a45adb, debugName = LauncherToDream }}
+11-27 18:17:51.226   856   927 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@40b9978, appThread = android.app.IApplicationThread$Stub$Proxy@c831851, debugName = QuickstepLaunchHome }}
+11-27 18:17:51.226   856   927 V WindowManagerShell:  Delegate animation for #20 to null
+11-27 18:17:51.226   856   927 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@ca106ab
+11-27 18:17:51.226   856   927 V WindowManagerShell: start default transition animation, info = {id=20 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{861e2ef u0 com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity)/@0x548469e sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{350776c u0 com.coupang.mobile/.activity.SplashActivity)/@0x17e657f sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+11-27 18:17:51.232   856   927 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@ca106ab
+11-27 18:17:51.260  5959  6590 W cr_media: BLUETOOTH_CONNECT permission is missing.
+11-27 18:17:51.262  5959  6590 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+11-27 18:17:51.294  6564  6582 I cr_LibraryLoader: Successfully loaded native library
+11-27 18:17:51.294  6564  6582 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms.
+11-27 18:17:51.294  5959  5959 W View    : requestLayout() improperly called by com.coupang.mobile.domain.sdp.business.webview.presentation.view.ProductDetailCommonWebView{5a5e70 VFED..C.. ......I. 0,1124-1080,3398} during layout: running second layout pass
+11-27 18:17:51.300  6564  6582 W SystemServiceRegistry: No service published for: uimode
+11-27 18:17:51.325   518  2345 I ImeTracker: com.coupang.mobile:6034ebfd: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_STATE_HIDDEN_FORWARD_NAV
+11-27 18:17:51.325   518  2345 I ImeTracker: com.coupang.mobile:6034ebfd: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-27 18:17:51.326  1457  1457 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+11-27 18:17:51.328  1457  1457 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+11-27 18:17:51.328  1457  1457 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.coupang.mobile fieldId=0 fieldName=null extras=null}, false)
+11-27 18:17:51.328  1457  1457 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+11-27 18:17:51.328  1457  1457 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+11-27 18:17:51.375  5551  5899 I FontLog : (REDACTED) Updating from directory version %d to %d from disk
+11-27 18:17:51.376  5551  5581 I FontLog : (REDACTED) Using directory in FlatBuffer format
+11-27 18:17:51.378  5551  5899 I FontLog : (REDACTED) Received query %s, URI %s
+11-27 18:17:51.380  5551  5899 I FontLog : (REDACTED) Query [%s] resolved to %s
+11-27 18:17:51.381  5551  5899 I FontLog : (REDACTED) Fetch %s end status %s
+11-27 18:17:51.403  5551  5899 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+11-27 18:17:51.404  5551  5899 I FontLog : (REDACTED) Received query %s, URI %s
+11-27 18:17:51.404  5551  5899 I FontLog : (REDACTED) Query [%s] resolved to %s
+11-27 18:17:51.406  5551  5899 I FontLog : (REDACTED) Fetch %s end status %s
+11-27 18:17:51.408  5551  5899 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+11-27 18:17:51.408  5551  5899 I FontLog : (REDACTED) Received query %s, URI %s
+11-27 18:17:51.408  5551  5899 I FontLog : (REDACTED) Query [%s] resolved to %s
+11-27 18:17:51.408  5551  5899 I FontLog : (REDACTED) Font PFD returned from cache for %s
+11-27 18:17:51.413  5551  5899 I FontLog : (REDACTED) Fetch %s end status %s
+11-27 18:17:51.413  5551  5899 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+11-27 18:17:51.414  5551  5899 I FontLog : (REDACTED) Received query %s, URI %s
+11-27 18:17:51.414  5551  5899 I FontLog : (REDACTED) Query [%s] resolved to %s
+11-27 18:17:51.414  5551  5899 I FontLog : (REDACTED) Font PFD returned from cache for %s
+11-27 18:17:51.414  5551  5899 I FontLog : (REDACTED) Fetch %s end status %s
+11-27 18:17:51.414  5551  5899 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+11-27 18:17:51.417  5959  6010 E CPNET   : REQ https://cmapi.coupang.com/v3/abtest/tracking
+11-27 18:17:51.418  5959  6010 E CPNET   : HDR X-Timestamp: 1795778269283
+11-27 18:17:51.418  5959  6010 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:51.418  5959  6010 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:51.418  5959  6010 E CPNET   : run-mode: production
+11-27 18:17:51.418  5959  6010 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:17:51.418  5959  6010 E CPNET   : x-cp-app-req-time: 1795774671407
+11-27 18:17:51.418  5959  6010 E CPNET   : x-view-name: /pdp
+11-27 18:17:51.418  5959  6010 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:51.418  5959  6010 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:17:51.418  5959  6010 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:51.418  5959  6010 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:51.418  5959  6010 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:51.418  5959  6010 E CPNET   : X-Signature: 29bb0e7a9a36d98e163ea3fa15b51e63bd2d5e91fcebdbf14997cbc2dcace67b
+11-27 18:17:51.418  5959  6010 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:51.418  5959  6010 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:51.418  1815  2384 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/6d7b45799b50e32be607afcfa192cf60bd35f993
+11-27 18:17:51.418  1815  2384 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/6d7b45799b50e32be607afcfa192cf60bd35f993)
+11-27 18:17:51.431  5959  6010 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/v3/abtest/tracking
+11-27 18:17:51.438  5959  6010 E CPWIRE  : WIRE POST https://cmapi.coupang.com/v3/abtest/tracking |HDR| X-Timestamp: 1795778269283
+11-27 18:17:51.438  5959  6010 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:51.438  5959  6010 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:51.438  5959  6010 E CPWIRE  : run-mode: production
+11-27 18:17:51.438  5959  6010 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:17:51.438  5959  6010 E CPWIRE  : x-cp-app-req-time: 1795774671407
+11-27 18:17:51.438  5959  6010 E CPWIRE  : x-view-name: /pdp
+11-27 18:17:51.438  5959  6010 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:51.438  5959  6010 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:17:51.438  5959  6010 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:51.438  5959  6010 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:51.438  5959  6010 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:51.438  5959  6010 E CPWIRE  : X-Signature: 29bb0e7a9a36d98e163ea3fa15b51e63bd2d5e91fcebdbf14997cbc2dcace67b
+11-27 18:17:51.438  5959  6010 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:51.438  5959  6010 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:51.438  5959  6010 E CPWIRE  : Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+11-27 18:17:51.438  5959  6010 E CPWIRE  : Content-Length: 79
+11-27 18:17:51.438  5959  6010 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:17:51.438  5959  6010 E CPWIRE  : Connection: Keep-Alive
+11-27 18:17:51.438  5959  6010 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:17:51.438  5959  6010 E CPWIRE  : traceparent: 00-ad24e299dfa1db9f51cdef78814f74d5-4604a7c76c59d889-00
+11-27 18:17:51.438  5959  6010 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1Nzc0NjcxNDM4JmM0PXhvbXE5SjBsV0gydTJQK0RtOWlySGs1VzBkWkVyMkNweklrWCsrcDdTOG5FTERyWGFqRXVoS0NkcWd6VE9NSHVOTjJMMUptWGNRWm1XTTl4YkF5N1NpZlA1c1ROL0ovYXQyNEJSU2cwRTZvR2xmbFJEeXJZL0p1ZndwRlRiU2JCK3AxOXVaaWU1QytsdmVuRFU0UGFzamdtMU5FRjlnMHFxOFpHJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVwWkJDdFJEKzNUNnZISXlyYk4vSWZwY1ExNm1VZmJGeUJFS1N2L0JjcUVYRUVVS0VsSWJGYTVlK2Myc0EwYUt3bWlhRTNDUUtiTDkwWkFWTGJlZEpvdz09JmM4PTFrOGU4NXFpZSZjOT01MiZzMT1UVFA1WFY0THFGZk54SHFjeFNrUUdyRzhJdGNIL1BsMTdCc3J1T0tGQm1VPSZzMj0xLjEuMCZzMz03bVlzRkpubTNGQT0mczY9QVIvU3hXdExKZkt2b0dxbHd3a3Y1MjgwL2ZrZzQ2U1NKZ25YK0JGTmF1eHpuT1h0MjRhZmVPYTI5aG1sSWtCSXZjRWNWSk03Q3ZFOHVNSDJTM2prQnVJPQ==
+11-27 18:17:51.527   856   953 D EGL_emulation: app_time_stats: avg=4485.18ms min=1.22ms max=31324.97ms count=7
+11-27 18:17:51.528  5959  6007 E CPDUMP  : URL https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882 len=96
+11-27 18:17:51.528  5959  6007 E CPDUMP  : {"rand":"1BDD4C52_03489210_1795774671485_110.70.51.17","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:17:51.529  5959  6007 E Volley  : [74] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882
+11-27 18:17:51.529  5959  6007 E CPNET   : REQ https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882
+11-27 18:17:51.529  5959  6007 E CPNET   : HDR X-Timestamp: 1795778268764
+11-27 18:17:51.529  5959  6007 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:51.529  5959  6007 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:51.529  5959  6007 E CPNET   : run-mode: production
+11-27 18:17:51.529  5959  6007 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:17:51.529  5959  6007 E CPNET   : baggage: enable-upstream-tti-info=true
+11-27 18:17:51.529  5959  6007 E CPNET   : x-cp-app-req-time: 1795774670887
+11-27 18:17:51.529  5959  6007 E CPNET   : x-view-name: /home
+11-27 18:17:51.529  5959  6007 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:51.529  5959  6007 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:17:51.529  5959  6007 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:51.529  5959  6007 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:51.529  5959  6007 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:51.529  5959  6007 E CPNET   : X-Signature: 2bdfa78aea9761cecfb14f2da375fb06735a813661bdf8fbe57ae6a0c11d3746
+11-27 18:17:51.529  5959  6007 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:51.529  5959  6007 E CPNET   : X-Trace-Ix-ID: 00000027-35ba-211b-0a8b-412d5c3ca54b
+11-27 18:17:51.529  5959  6007 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:51.530  5959  6007 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882
+11-27 18:17:51.530  5959  6007 E CPWIRE  : WIRE GET https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882 |HDR| X-Timestamp: 1795778268764
+11-27 18:17:51.530  5959  6007 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:51.530  5959  6007 E CPWIRE  : run-mode: production
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:17:51.530  5959  6007 E CPWIRE  : baggage: enable-upstream-tti-info=true
+11-27 18:17:51.530  5959  6007 E CPWIRE  : x-cp-app-req-time: 1795774670887
+11-27 18:17:51.530  5959  6007 E CPWIRE  : x-view-name: /home
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-Signature: 2bdfa78aea9761cecfb14f2da375fb06735a813661bdf8fbe57ae6a0c11d3746
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:51.530  5959  6007 E CPWIRE  : X-Trace-Ix-ID: 00000027-35ba-211b-0a8b-412d5c3ca54b
+11-27 18:17:51.530  5959  6007 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:51.530  5959  6007 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:17:51.530  5959  6007 E CPWIRE  : Connection: Keep-Alive
+11-27 18:17:51.530  5959  6007 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:17:51.530  5959  6007 E CPWIRE  : traceparent: 00-a41c540bc85f0c3f42b7e10833944c3a-c1c295b42b562da2-00
+11-27 18:17:51.530  5959  6007 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1Nzc0NjcxNTMwJmM0PXhvbXE5SjBsV0gydTJQK0RtOWlySGs1VzBkWkVyMkNweklrWCsrcDdTOG5FTERyWGFqRXVoS0NkcWd6VE9NSHVOTjJMMUptWGNRWm1XTTl4YkF5N1NpZlA1c1ROL0ovYXQyNEJSU2cwRTZvR2xmbFJEeXJZL0p1ZndwRlRiU2JCK3AxOXVaaWU1QytsdmVuRFU0UGFzamdtMU5FRjlnMHFxOFpHJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVwWkJDdFJEKzNUNnZISXlyYk4vSWZwY1ExNm1VZmJGeUJFS1N2L0JjcUVYRUVVS0VsSWJGYTVlK2Myc0EwYUt3bWlhRTNDUUtiTDkwWkFWTGJlZEpvdz09JmM4PTFrOGU4NXFsYSZjOT01MyZzMT1NVmd6bVVGRFZORmdmNjI3aUk1UUt6VEdkV01MNmJlcmtUbm5LMHE2VUdRPSZzMj0xLjEuMCZzMz1pL3BPVGRmbTJlUT0mczY9QVUzSVRMZ2Z1RVRkUTJCWjFpS0NCQVMrQmJHM2dyd1ZDTDg1dkhZK0dMckcrb09MdmVENUhvQzI5aG1sSWtCSXZSZ2hGOFJzd0VMa25KdGlYT1NqQmlnPQ==
+11-27 18:17:51.541   856   927 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#20)android.os.BinderProxy@dcb4a23@0
+11-27 18:17:51.542   518   534 V WindowManager: Finish Transition #20: created at 11-27 18:17:50.894 collect-started=0.033ms request-sent=8.804ms started=15.331ms ready=33.191ms sent=330.105ms finished=648.1ms
+11-27 18:17:51.543   856   927 V WindowManagerShell: Track 0 became idle
+11-27 18:17:51.543   856   927 V WindowManagerShell: All active transition animations finished
+11-27 18:17:51.561  1815  6931 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/4dd4842b36c93e8a57996c0dc8f2893613be6e87
+11-27 18:17:51.561  1815  6931 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/4dd4842b36c93e8a57996c0dc8f2893613be6e87)
+11-27 18:17:51.609  4571  5104 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554233
+11-27 18:17:51.611  4571  4673 D cevx    : Starting download: https://c.tenor.com/XbcbbNJsF_4AAAAk/tenor.gif
+11-27 18:17:51.611  4571  4673 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/XbcbbNJsF_4AAAAk/tenor.gif)
+11-27 18:17:51.709  4571  6198 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554234
+11-27 18:17:51.710  4571  5104 D cevx    : Starting download: https://c.tenor.com/1HV4B3GCV6UAAAAk/tenor.gif
+11-27 18:17:51.710  4571  5104 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/1HV4B3GCV6UAAAAk/tenor.gif)
+11-27 18:17:52.130  1815  7327 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/c719496c013a2622f576f8e2bf529f0a546fedcf
+11-27 18:17:52.130  1815  7327 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/c719496c013a2622f576f8e2bf529f0a546fedcf)
+11-27 18:17:52.149  5959  6008 E CPDUMP  : URL https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED len=96
+11-27 18:17:52.149  5959  6008 E CPDUMP  : {"rand":"FDFB3224_99808612_1795774671591_110.70.51.17","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:17:52.149  5959  6010 E CPDUMP  : URL https://cmapi.coupang.com/v3/abtest/tracking len=35
+11-27 18:17:52.149  5959  6010 E CPDUMP  : {"rCode":"RET0000","rMessage":"성공"}
+11-27 18:17:52.149  5959  6007 E CPDUMP  : URL https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882 len=96
+11-27 18:17:52.149  5959  6007 E CPDUMP  : {"rand":"DD334E53_70598199_1795774672106_110.70.51.17","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:17:52.150  5959  6008 E Volley  : [75] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:17:52.150  5959  6008 E CPNET   : REQ https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:17:52.150  5959  6008 E CPNET   : HDR X-Timestamp: 1795778268875
+11-27 18:17:52.150  5959  6008 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:52.150  5959  6008 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:52.150  5959  6008 E CPNET   : run-mode: production
+11-27 18:17:52.150  5959  6008 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:17:52.150  5959  6008 E CPNET   : x-cp-app-req-time: 1795774670999
+11-27 18:17:52.150  5959  6008 E CPNET   : x-view-name: /pdp
+11-27 18:17:52.150  5959  6008 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:52.150  5959  6008 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:17:52.150  5959  6008 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:52.150  5959  6008 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:52.150  5959  6008 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:52.150  5959  6008 E CPNET   : X-Signature: 413d7ea9ba53f4193f54c6611ec7a62b5a55347353b08035dcfbf03b4df94f86
+11-27 18:17:52.150  5959  6008 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:52.150  5959  6008 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:52.150  5959  6007 E Volley  : [74] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795861070882&atfNudgeFrictionReductionEnabledTimestamp=1795861070882
+11-27 18:17:52.152  5959  6008 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:17:52.152  5959  6008 E CPWIRE  : WIRE GET https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED |HDR| X-Timestamp: 1795778268875
+11-27 18:17:52.152  5959  6008 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||fcpHwaw3SSi6vIv91RdWKO:APA91bGhvGIDE3KNe-OZ3xyXl0hu1A8n1sL4cblgxay0LImPMgPx0qehWy961nV0QLXqcHr-ckndjtTtxaQp9BmMl9--LOzkEoAEP83GWgu1yfxmjti1_FI|0b30d652-657e-37ad-ab34-777000a50a50|Y|sdk_gphone64_arm64|0b30d652657ee7ad2b34777000a50a50|92e9eb53-634c-4c3e-8cef-d17956208eed|XXHDPI|17957745415263935439341||0||wifi|-1|||Asia/Shanghai|e51924837ebd4812b50cfaae9dfab77a909c4ada||1080|440|-1|1.0|true
+11-27 18:17:52.152  5959  6008 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:17:52.152  5959  6008 E CPWIRE  : run-mode: production
+11-27 18:17:52.152  5959  6008 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:17:52.152  5959  6008 E CPWIRE  : x-cp-app-req-time: 1795774670999
+11-27 18:17:52.152  5959  6008 E CPWIRE  : x-view-name: /pdp
+11-27 18:17:52.152  5959  6008 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:17:52.152  5959  6008 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:17:52.152  5959  6008 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:17:52.152  5959  6008 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:17:52.152  5959  6008 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:17:52.152  5959  6008 E CPWIRE  : X-Signature: 413d7ea9ba53f4193f54c6611ec7a62b5a55347353b08035dcfbf03b4df94f86
+11-27 18:17:52.152  5959  6008 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: ko-KR
+11-27 18:17:52.152  5959  6008 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.036.A4)
+11-27 18:17:52.152  5959  6008 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:17:52.152  5959  6008 E CPWIRE  : Connection: Keep-Alive
+11-27 18:17:52.152  5959  6008 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:17:52.152  5959  6008 E CPWIRE  : traceparent: 00-59f030271a81a904bb7e9c16e430c496-6ac516b69381c26b-00
+11-27 18:17:52.152  5959  6008 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1Nzc0NjcyMTUyJmM0PXhvbXE5SjBsV0gydTJQK0RtOWlySGs1VzBkWkVyMkNweklrWCsrcDdTOG5FTERyWGFqRXVoS0NkcWd6VE9NSHVOTjJMMUptWGNRWm1XTTl4YkF5N1NpZlA1c1ROL0ovYXQyNEJSU2cwRTZvR2xmbFJEeXJZL0p1ZndwRlRiU2JCK3AxOXVaaWU1QytsdmVuRFU0UGFzamdtMU5FRjlnMHFxOFpHJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVwWkJDdFJEKzNUNnZISXlyYk4vSWZwY1ExNm1VZmJGeUJFS1N2L0JjcUVYRUVVS0VsSWJGYTVlK2Myc0EwYUt3bWlhRTNDUUtiTDkwWkFWTGJlZEpvdz09JmM4PTFrOGU4NXI4byZjOT01NCZzMT1abHdLc0c1OVJHOXUzVk4vdmpiWXZ2aG9jd3NIV1V2ajRYN1ZROVNKZFNZPSZzMj0xLjEuMCZzMz0vQWFnTUFtazBGcz0mczY9QVlVeS9WeUs3NHFzdndsdTMyUDNTNjlLNWczT0xZN1dUUFd6YWVReWFQZ3RmQVVOTzJaL21BYTI5aG1sSWtCSXZkVlBMMG9ZWUttZzlPeXV4czhuWGJVPQ==
+11-27 18:17:52.169   518   949 D CoreBackPreview: Window{75d3fbf u0 com.coupang.mobile/com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1a00651, mPriority=0, mIsAnimationCallback=false}
+11-27 18:17:52.178  5959  6064 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-27 18:17:52.211  4571  4673 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554235
+11-27 18:17:52.214  4571  6198 D cevx    : Starting download: https://c.tenor.com/lngU4P3JhMMAAAAk/tenor.gif
+11-27 18:17:52.214  4571  6198 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/lngU4P3JhMMAAAAk/tenor.gif)
+11-27 18:17:52.216   856   953 D EGL_emulation: app_time_stats: avg=3572.93ms min=1.22ms max=32063.59ms count=9
+11-27 18:17:52.441  4571  5104 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554236
+11-27 18:17:52.444  4571  4673 D cevx    : Starting download: https://c.tenor.com/Gm7MRQex2zYAAAAk/tenor.gif
+11-27 18:17:52.444  4571  4673 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/Gm7MRQex2zYAAAAk/tenor.gif)
+11-27 18:17:52.445  1815  2384 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/1325c8030bf04f8bea226f332eab2b855b58e2c3
+11-27 18:17:52.445  1815  2384 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/1325c8030bf04f8bea226f332eab2b855b58e2c3)
+11-27 18:17:52.532   856   953 D EGL_emulation: app_time_stats: avg=18.50ms min=0.57ms max=45.18ms count=54
+11-27 18:17:52.750  5959  6008 E CPDUMP  : URL https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED len=96
+11-27 18:17:52.750  5959  6008 E CPDUMP  : {"rand":"D544A9A2_90843715_1795774672730_110.70.51.17","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:17:52.750  5959  6008 E Volley  : [75] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&feedId=feed-736b5331d5b14fd0938821c2beccdea5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=e51924837ebd4812b50cfaae9dfab77a909c4ada&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=198487329&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:17:52.814  4571  6198 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554237
+11-27 18:17:52.816  1815  6931 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/3f890bc3c88ec8bdd5980d4c6ed1406e59f7a675
+11-27 18:17:52.816  1815  6931 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/3f890bc3c88ec8bdd5980d4c6ed1406e59f7a675)
+11-27 18:17:52.825  4571  5104 D cevx    : Starting download: https://c.tenor.com/Jg2C1zZb53EAAAAk/tenor.gif
+11-27 18:17:52.825  4571  5104 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/Jg2C1zZb53EAAAAk/tenor.gif)
+11-27 18:17:53.065  4571  4673 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554238
+11-27 18:17:53.066  4571  6198 D cevx    : Starting download: https://c.tenor.com/SRM0gCmGM7IAAAAk/tenor.gif
+11-27 18:17:53.067  4571  6198 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/SRM0gCmGM7IAAAAk/tenor.gif)
+11-27 18:17:53.150  1815  6927 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/8889cb1f4bc2d8bf066795a8064d93d6a3c8e4fb
+11-27 18:17:53.150  1815  6927 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/8889cb1f4bc2d8bf066795a8064d93d6a3c8e4fb)
+11-27 18:17:53.489  4571  5104 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554239
+11-27 18:17:53.490  4571  4673 D cevx    : Starting download: https://c.tenor.com/sdy4GldL-VAAAAAk/tenor.gif
+11-27 18:17:53.490  4571  4673 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/sdy4GldL-VAAAAAk/tenor.gif)
+11-27 18:17:53.531  1815  7327 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/6ee68311cccdce71a8e83420e21de98336836892
+11-27 18:17:53.531  1815  7327 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/6ee68311cccdce71a8e83420e21de98336836892)
+11-27 18:17:53.549   856   953 D EGL_emulation: app_time_stats: avg=15.62ms min=0.65ms max=33.06ms count=56
+11-27 18:17:53.617  4571  4571 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_CountryCodeDetectorAction elapsedRealTime: 171144 currentTimeMillis: 1795774673617
+11-27 18:17:53.617  4571  4571 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_SelfParticipantsRefreshAction elapsedRealTime: 171144 currentTimeMillis: 1795774673617
+11-27 18:17:53.618  4571  4670 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_CountryCodeDetectorAction elapsedRealTime: 171145 currentTimeMillis: 1795774673618
+11-27 18:17:53.619  4571  4670 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_SelfParticipantsRefreshAction elapsedRealTime: 171146 currentTimeMillis: 1795774673619
+11-27 18:17:53.620   518  2345 W ProcessStats: Tracking association SourceState{4a02a45 com.coupang.mobile/10190 BTop #14067} whose proc state 2 is better than process ProcessState{1df3c7 com.google.android.gms/10123 pkg=com.google.android.gms} proc state 9 (65 skipped)
+11-27 18:17:53.620  4571  7490 I Bugle   : CountryCodeDetector: updateMainDeviceCountry from default subscription network country. detected country: us
+11-27 18:17:53.621  4571  7490 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_CountryCodeDetectorAction elapsedRealTime: 171148 currentTimeMillis: 1795774673621
+11-27 18:17:53.625  4571  7490 I BugleDataModel: ParticipantRefresh: ContactContentObserver created
+11-27 18:17:53.626  4571  7490 I BugleDataModel: ParticipantFullRefresh: Start participant refresh. refreshMode: SELF_ONLY
+11-27 18:17:53.631  4571  7490 I BugleDataModel: SelfParticipantsData#refreshSelfParticipantList([1])
+11-27 18:17:53.636  4571  7490 I BugleDataModel: SelfParticipantsData#findSelfParticipantForSim cant find self by serial for sub=1
+11-27 18:17:53.639  4571  7490 I BugleDataModel: SelfParticipantsData: insertSelfParticipant. participantId: 2, selfParticipantId: 2, subId: 1
+11-27 18:17:53.647  4571  7490 I Bugle   : CountryCodeDetector: updateMainDeviceCountry from default subscription network country. detected country: us
+11-27 18:17:53.680  4571  6198 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554240
+11-27 18:17:53.683  4571  7490 I BugleDataModel: SubscriptionsTracker bindToTrackingMap bound participants: [ParticipantId=1 subId=-1, ParticipantId=2 subId=1]
+11-27 18:17:53.685  4571  5104 D cevx    : Starting download: https://c.tenor.com/uwVXJKa4zPAAAAAk/tenor.gif
+11-27 18:17:53.685  4571  5104 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/uwVXJKa4zPAAAAAk/tenor.gif)
+11-27 18:17:53.699   518  2345 D ActivityManager: sync unfroze 1811 android.process.acore for 7
+11-27 18:17:53.728  4571  7490 I BugleDataModel: ParticipantFullRefresh: Number of participants refreshed: 2
+11-27 18:17:53.729  4571  7490 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_SelfParticipantsRefreshAction elapsedRealTime: 171256 currentTimeMillis: 1795774673729
+11-27 18:17:53.848  1815  6931 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/4f9ad1b9197d8af42e73e505ef9d94f62bb8c1bd
+11-27 18:17:53.848  1815  6931 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/4f9ad1b9197d8af42e73e505ef9d94f62bb8c1bd)
+11-27 18:17:53.900   518  2796 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-27 18:17:53.901   347  4768 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 724608
+11-27 18:17:54.142  4571  4673 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554241
+11-27 18:17:54.144  4571  7490 D cevx    : Starting download: https://c.tenor.com/yo4EXUSX8TkAAAAk/tenor.gif
+11-27 18:17:54.144  4571  7490 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/yo4EXUSX8TkAAAAk/tenor.gif)
+11-27 18:17:54.255  1815  6927 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/786016e8bbb9d47baac489c657bb5927ddb8f25d
+11-27 18:17:54.255  1815  6927 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/786016e8bbb9d47baac489c657bb5927ddb8f25d)
+11-27 18:17:54.537  4571  5104 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554242
+11-27 18:17:54.541  4571  4673 D cevx    : Starting download: https://c.tenor.com/1Uxfz02VWCAAAAAk/tenor.gif
+11-27 18:17:54.541  4571  4673 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/1Uxfz02VWCAAAAAk/tenor.gif)
+11-27 18:17:54.591  1815  7327 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/e464dd8732642f94910ebb8b9cb71a99273f008c
+11-27 18:17:54.591  1815  7327 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/e464dd8732642f94910ebb8b9cb71a99273f008c)
+11-27 18:17:54.969  1815  6931 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/c4a9a567c30117dbfced4208c4abca9cf8681bdf
+11-27 18:17:54.969  1815  6931 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/c4a9a567c30117dbfced4208c4abca9cf8681bdf)
+11-27 18:17:55.073  4571  7490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554243
+11-27 18:17:55.076  4571  5104 D cevx    : Starting download: https://c.tenor.com/97HoAIHO_TMAAAAk/tenor.gif
+11-27 18:17:55.076  4571  5104 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/97HoAIHO_TMAAAAk/tenor.gif)
+11-27 18:17:55.153  4571  4673 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554244
+11-27 18:17:55.155  4571  7490 D cevx    : Starting download: https://c.tenor.com/P64ts_1-2CIAAAAk/tenor.gif
+11-27 18:17:55.155  4571  7490 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/P64ts_1-2CIAAAAk/tenor.gif)
+11-27 18:17:55.314  1815  2384 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/1814c17f24b71ef60cb32d9e042ff3d13c5d503a
+11-27 18:17:55.314  1815  2384 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/1814c17f24b71ef60cb32d9e042ff3d13c5d503a)
+11-27 18:17:55.683  4571  5104 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554245
+11-27 18:17:55.735  4571  4571 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 173262 currentTimeMillis: 1795774675735
+11-27 18:17:55.737  1815  7327 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/039e3964b9137b3f1659128a0071dd017a841d20
+11-27 18:17:55.737  1815  7327 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/039e3964b9137b3f1659128a0071dd017a841d20)
+11-27 18:17:55.738  4571  4670 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_GenericWorkerQueueAction elapsedRealTime: 173265 currentTimeMillis: 1795774675738
+11-27 18:17:55.745  4571  6198 I BugleJobs: GenericWorkerQueueAction: Work found
+11-27 18:17:55.748  4571  4670 I BugleJobs: GenericWorkerQueueAction: Rescheduling immediately to continue processing since we didn't yet reach the end.
+11-27 18:17:55.751   518   604 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+11-27 18:17:55.752  4571  7490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554246
+11-27 18:17:55.753  4571  6198 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 173280 currentTimeMillis: 1795774675753
+11-27 18:17:55.757  4571  7491 D cevx    : Starting download: https://c.tenor.com/qK25DszMmeMAAAAk/tenor.gif
+11-27 18:17:55.757  4571  7491 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/qK25DszMmeMAAAAk/tenor.gif)
+11-27 18:17:55.759  4571  4571 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 173286 currentTimeMillis: 1795774675759
+11-27 18:17:55.760  4571  4673 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_GenericWorkerQueueAction elapsedRealTime: 173287 currentTimeMillis: 1795774675760
+11-27 18:17:55.761  4571  7490 I BugleJobs: GenericWorkerQueueAction: Bailing early, no work found, no failed work found
+11-27 18:17:55.761  4571  7490 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 173288 currentTimeMillis: 1795774675761
+11-27 18:17:55.944  4571  7490 D cevx    : Starting download: https://c.tenor.com/PBQeETKZ-wsAAAAk/tenor.gif
+11-27 18:17:55.944  4571  7490 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/PBQeETKZ-wsAAAAk/tenor.gif)
+11-27 18:17:56.023  1815  6931 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/94438982e8f7417b0a2b4ebe597e4b22904c40d5
+11-27 18:17:56.023  1815  6931 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/94438982e8f7417b0a2b4ebe597e4b22904c40d5)
+11-27 18:17:56.391  4571  7491 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554247
+11-27 18:17:56.402  4571  5104 D cevx    : Starting download: https://c.tenor.com/C6qHm6990aoAAAAk/tenor.gif
+11-27 18:17:56.402  4571  5104 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/C6qHm6990aoAAAAk/tenor.gif)
+11-27 18:17:56.640  4571  7490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554248
+11-27 18:17:56.644  1815  6929 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/1e6f6bd11f20dd552458dfdd4c60eca5509c1d97
+11-27 18:17:56.644  1815  6929 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/1e6f6bd11f20dd552458dfdd4c60eca5509c1d97)
+11-27 18:17:56.851  1815  2384 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/e3c2bb562256a27869b4a28748ac7427d51d9453
+11-27 18:17:56.851  1815  2384 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/e3c2bb562256a27869b4a28748ac7427d51d9453)
+11-27 18:17:57.024  4571  5104 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554249
+11-27 18:17:57.164  4571  7491 D cevx    : Starting download: https://c.tenor.com/oQG3LFZ5CIUAAAAk/tenor.gif
+11-27 18:17:57.164  4571  7491 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/oQG3LFZ5CIUAAAAk/tenor.gif)
+11-27 18:17:57.267  4571  7490 D cevx    : Starting download: https://c.tenor.com/NF4F60jCiIgAAAAk/tenor.gif
+11-27 18:17:57.267  4571  7490 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/NF4F60jCiIgAAAAk/tenor.gif)
+11-27 18:17:57.343  1815  6931 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/d6195c20e9b469f42673da6aa1d276522b792f8e
+11-27 18:17:57.343  1815  6931 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/d6195c20e9b469f42673da6aa1d276522b792f8e)
+11-27 18:17:57.696  1815  6929 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/c2d9f8d510d80d26fca2e60cf9f2d37292a1cf04
+11-27 18:17:57.696  1815  6929 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/c2d9f8d510d80d26fca2e60cf9f2d37292a1cf04)
+11-27 18:17:57.782  4571  7491 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554250
+11-27 18:17:57.883  4571  7490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554251
+11-27 18:17:57.900  4571  5104 D cevx    : Starting download: https://c.tenor.com/0BP-FJexCAMAAAAk/tenor.gif
+11-27 18:17:57.900  4571  5104 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/0BP-FJexCAMAAAAk/tenor.gif)
+11-27 18:17:58.217  1815  7327 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/fb78e7b329190898da57110df76cb801fc202ffc
+11-27 18:17:58.217  1815  7327 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/fb78e7b329190898da57110df76cb801fc202ffc)
+11-27 18:17:58.263  4571  7490 D cevx    : Starting download: https://c.tenor.com/R9feEfMw9HsAAAAk/tenor.gif
+11-27 18:17:58.264  4571  7490 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/R9feEfMw9HsAAAAk/tenor.gif)
+11-27 18:17:58.405  1815  6931 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/7df3b762cd427e2aca266d59fc8f34d4082680e8
+11-27 18:17:58.405  1815  6931 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/7df3b762cd427e2aca266d59fc8f34d4082680e8)
+11-27 18:17:58.734  4571  5104 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554252
+11-27 18:17:58.738  4571  7491 D cevx    : Starting download: https://c.tenor.com/YhRVyP8wgIIAAAAk/tenor.gif
+11-27 18:17:58.738  4571  7491 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/YhRVyP8wgIIAAAAk/tenor.gif)
+11-27 18:17:58.894  4571  7490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554253
+11-27 18:17:59.126  4571  5104 D cevx    : Starting download: https://c.tenor.com/rdXxVEqOYlgAAAAk/tenor.gif
+11-27 18:17:59.126  4571  5104 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/rdXxVEqOYlgAAAAk/tenor.gif)
+11-27 18:17:59.146   856   856 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-27 18:17:59.274  1815  6929 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/609ddd077ac45bac8398e1aabe59a296afe0a639
+11-27 18:17:59.274  1815  6929 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/609ddd077ac45bac8398e1aabe59a296afe0a639)
+11-27 18:17:59.465  4571  7491 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554254
+11-27 18:17:59.796  4571  5104 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554255
+11-27 18:18:00.015  4571  7490 D cevx    : Starting download: https://c.tenor.com/Tb3VRYTHdt4AAAAk/tenor.gif
+11-27 18:18:00.015  4571  7490 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/Tb3VRYTHdt4AAAAk/tenor.gif)
+11-27 18:18:00.026  4571  5104 D cevx    : Starting download: https://c.tenor.com/KwC7gpNPTDUAAAAk/tenor.gif
+11-27 18:18:00.026  4571  5104 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/KwC7gpNPTDUAAAAk/tenor.gif)
+11-27 18:18:00.032   856   953 D EGL_emulation: app_time_stats: avg=1114.87ms min=15.66ms max=7629.78ms count=7
+11-27 18:18:00.038  1670  1997 I AiAiEcho: Predicting[0]: 
+11-27 18:18:00.038  1670  1997 I AiAiEcho: EchoTargets: 
+11-27 18:18:00.038  1670  1997 I AiAiEcho: Filtered by AiAi flag check: 
+11-27 18:18:00.038  1670  1997 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+11-27 18:18:00.039  1670  1997 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+11-27 18:18:00.040   856   856 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+11-27 18:18:00.040  1815  7327 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/62b59a745110ff88cfc02d07e0a3d701b7b4d53e
+11-27 18:18:00.040  1815  7327 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/62b59a745110ff88cfc02d07e0a3d701b7b4d53e)
+11-27 18:18:00.049  1815  6929 D u       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/84807be8038e20f0e125470081fed4eb9f060c5b
+11-27 18:18:00.049  1815  6929 V u       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-pop/1213/84807be8038e20f0e125470081fed4eb9f060c5b)
+11-27 18:18:00.709   518  2345 D OomAdjuster: Not killing cached processes
+11-27 18:18:00.834  4571  5104 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554257
+11-27 18:18:00.834  4571  7490 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1795774554256
+11-27 18:18:00.948  1670  2241 I IPCThreadState: oneway function results for code 2 on binder at 0xb400007c3d717150 will be dropped but finished with status UNKNOWN_TRANSACTION
+11-27 18:18:00.955   518   591 D CompatibilityChangeReporter: Compat change id reported: 265195908; UID 10116; state: ENABLED
+11-27 18:18:00.964  1695  2195 I AssistantForeground: (REDACTED) Get launcher package: %s
+11-27 18:18:00.977   518   600 D ActivityManager: freezing 1805 com.google.process.gservices
+11-27 18:18:01.041  4571  7491 D cevx    : Starting download: https://c.tenor.com/9DY4NT9R_YMAAAAk/tenor.gif
+11-27 18:18:01.041  4571  7491 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/9DY4NT9R_YMAAAAk/tenor.gif)
+11-27 18:18:01.047  4571  4673 D cevx    : Starting download: https://c.tenor.com/-dHADrq1XfMAAAAk/tenor.gif
+11-27 18:18:01.047  4571  4673 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/-dHADrq1XfMAAAAk/tenor.gif)
+11-27 18:18:01.052  7499  7499 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-27 18:18:01.060  1678  2082 W MediaProvider: isAppCloneUserPair for user 0: false
+11-27 18:18:01.064  7499  7499 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-27 18:18:01.089   157   157 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-27 18:18:01.089  7499  7501 I Gralloc4: mapper 4.x is not supported
+11-27 18:18:01.114   518   855 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:518/1000(android) for DataUsageRequest [ requestId=18, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3420657 ] accessLevel:3
+11-27 18:18:01.114   518   776 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:518/1000(android) for DataUsageRequest [ requestId=19, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3416627 ] accessLevel:3
+11-27 18:18:01.142  5551  7037 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+11-27 18:18:01.144  5551  5586 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+11-27 18:18:01.158  5602  7502 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+11-27 18:18:01.160  5959  5959 W Thread-37: type=1400 audit(0.0:2545): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532019 scontext=u:r:untrusted_app:s0:c190,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.coupang.mobile
+11-27 18:18:01.160  5959  5959 W Thread-37: type=1400 audit(0.0:2546): avc:  denied  { read } for  name="tcp6" dev="proc" ino=4026532102 scontext=u:r:untrusted_app:s0:c190,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.coupang.mobile
+11-27 18:18:01.206   518  2345 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+11-27 18:18:01.208   518  2345 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+11-27 18:18:01.212   518   534 I ActivityManager: Broadcast completed: result=0
+11-27 18:18:01.214  1678  2751 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+11-27 18:18:01.219  1678  2751 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+11-27 18:18:01.234  5551  5769 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+11-27 18:18:01.235  5551  7037 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s

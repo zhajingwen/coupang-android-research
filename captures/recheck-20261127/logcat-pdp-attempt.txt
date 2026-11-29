@@ -1,0 +1,344 @@
+--------- beginning of main
+11-27 18:41:13.437  1301  1301 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=600.0, y[0]=920.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=2176962, downTime=2176962, deviceId=-1, source=0x1002, displayId=0, eventId=-1062975616 }
+11-27 18:41:13.440  1301  1301 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=600.0, y[0]=920.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=2176962, downTime=2176962, deviceId=-1, source=0x1002, displayId=0, eventId=-660677058 }
+11-27 18:41:13.449  5010  5148 D EGL_emulation: app_time_stats: avg=558.41ms min=117.58ms max=999.25ms count=2
+11-27 18:41:13.449   489  1624 D audioserver: FGS Logger Transaction failed
+11-27 18:41:13.449   489  1624 D audioserver: -129
+11-27 18:41:13.450   489  4691 D AudioFlinger: ro.audio.silent will be ignored for threads on AUDIO_DEVICE_OUT_REMOTE_SUBMIX
+11-27 18:41:13.508  5010  5083 E CPNET   : REQ https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503
+11-27 18:41:13.508  5010  5083 E CPNET   : HDR X-Timestamp: 1795772472888
+11-27 18:41:13.508  5010  5083 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:13.508  5010  5083 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:13.508  5010  5083 E CPNET   : run-mode: production
+11-27 18:41:13.508  5010  5083 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:41:13.508  5010  5083 E CPNET   : baggage: enable-upstream-tti-info=true
+11-27 18:41:13.508  5010  5083 E CPNET   : x-cp-app-req-time: 1795772473504
+11-27 18:41:13.508  5010  5083 E CPNET   : x-view-name: /home
+11-27 18:41:13.508  5010  5083 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:13.508  5010  5083 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:41:13.508  5010  5083 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:13.508  5010  5083 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:13.508  5010  5083 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:13.508  5010  5083 E CPNET   : X-Signature: 77c9c7ba36c0b5ba1c1a8a8eea803af0fb6bff408a0927abb714ac5d7fe8282d
+11-27 18:41:13.508  5010  5083 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:13.508  5010  5083 E CPNET   : X-Trace-Ix-ID: 000001fa-e029-dd75-71ce-3d0347e4c0fe
+11-27 18:41:13.508  5010  5083 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:13.512  5010  5083 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503
+--------- beginning of system
+11-27 18:41:13.513   689   876 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1080x2340 ROTATION_0}
+11-27 18:41:13.514   689   876 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=coupang://deeplink/... pkg=com.coupang.mobile cmp=com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity (has extras)} with LAUNCH_MULTIPLE from uid 10195 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+11-27 18:41:13.514   903   976 V WindowManagerShell: Transition requested: android.os.BinderProxy@d190f54 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=47 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.coupang.mobile/.activity.SplashActivity } baseActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.home.presentation.view.MainActivity} topActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity} origActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.activity.SplashActivity} realActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.home.presentation.view.MainActivity} numActivities=2 lastActiveTime=2177039 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@54f4efd} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{183e7f2 com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-27 18:41:13.525  5010  5083 E CPWIRE  : WIRE GET https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503 |HDR| X-Timestamp: 1795772472888
+11-27 18:41:13.525  5010  5083 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:13.525  5010  5083 E CPWIRE  : run-mode: production
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:41:13.525  5010  5083 E CPWIRE  : baggage: enable-upstream-tti-info=true
+11-27 18:41:13.525  5010  5083 E CPWIRE  : x-cp-app-req-time: 1795772473504
+11-27 18:41:13.525  5010  5083 E CPWIRE  : x-view-name: /home
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-Signature: 77c9c7ba36c0b5ba1c1a8a8eea803af0fb6bff408a0927abb714ac5d7fe8282d
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:13.525  5010  5083 E CPWIRE  : X-Trace-Ix-ID: 000001fa-e029-dd75-71ce-3d0347e4c0fe
+11-27 18:41:13.525  5010  5083 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:13.525  5010  5083 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:41:13.525  5010  5083 E CPWIRE  : Connection: Keep-Alive
+11-27 18:41:13.525  5010  5083 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:41:13.525  5010  5083 E CPWIRE  : traceparent: 00-fecc34fe1eb4f6440a3e1476d5cdbd73-c03f13d3fae40893-00
+11-27 18:41:13.525  5010  5083 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1NzcyNDczNTI0JmM0PThFZUZCN0hIdy9TR0tnTzVnT1J4R2NOMXo2Mkh1dDRVdHVvdEtzK0s1b3ZqZ0lwS1FRRm1sMm1uQzcveWtSVzdtRnF3MmpqUUNXdEJFVThiV0k4UWVrbkpVeHpPL1ZRZUtqYkQ0MXhkZlpaT1J3YVpvczBNU0YyL2JQMDJMazhCS2p4a3lXYkhmNjM5SDRtT2FlQ2VkM0FJSEphVG1INE1mYzJCJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUUwOWZ5K1ZJdDJrY215N1VoV2FZaCs1ZXNaUW9OMXpza2JyL0REejVhVnQ0NDlvWDRiK1VnSE1iN0J5UmpzR0pvL2lyNzRlSE8yaUZYNGZ6dkd3TDBnZz09JmM4PTFrOGU2Mm81ayZjOT05OCZzMT13WHFRanBiZmRZdjJDelhWK05VbDFwOHp3ZUNURFIvTUp5U0dRL1Rudm5NPSZzMj0xLjEuMCZzMz1RSTVPdFhpWE5aWT0mczY9QVI2ZEEwTHZjQXMrb05leHpWcmsyY2RCbTlHRHdUeGZxMnJBSlpldmI5UG9hZTg4RlppR09RRzI5aG1sSWtCSXZidzVFV0Q1ZDZNTWFwWDJrbXRDMXdZPQ==
+11-27 18:41:13.544  1390  1390 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-27 18:41:13.544  1390  1390 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-27 18:41:13.544   492   492 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-27 18:41:13.575   489  4691 D audioserver: FGS Logger Transaction failed
+11-27 18:41:13.575   489  4691 D audioserver: -129
+11-27 18:41:13.638  5010  5086 E CPNET   : REQ https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:41:13.638  5010  5086 E CPNET   : HDR X-Timestamp: 1795772473021
+11-27 18:41:13.638  5010  5086 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:13.638  5010  5086 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:13.638  5010  5086 E CPNET   : run-mode: production
+11-27 18:41:13.638  5010  5086 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:41:13.638  5010  5086 E CPNET   : x-cp-app-req-time: 1795772473637
+11-27 18:41:13.638  5010  5086 E CPNET   : x-view-name: /pdp
+11-27 18:41:13.638  5010  5086 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:13.638  5010  5086 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:41:13.638  5010  5086 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:13.638  5010  5086 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:13.638  5010  5086 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:13.638  5010  5086 E CPNET   : X-Signature: 1a3e800752439308cddc0e56d0070d31c18d53a5d15c52b69b4b8799828df0ee
+11-27 18:41:13.638  5010  5086 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:13.638  5010  5086 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:13.639  5010  5086 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:41:13.639  5010  5086 E CPWIRE  : WIRE GET https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED |HDR| X-Timestamp: 1795772473021
+11-27 18:41:13.639  5010  5086 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:13.639  5010  5086 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:13.639  5010  5086 E CPWIRE  : run-mode: production
+11-27 18:41:13.639  5010  5086 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:41:13.639  5010  5086 E CPWIRE  : x-cp-app-req-time: 1795772473637
+11-27 18:41:13.639  5010  5086 E CPWIRE  : x-view-name: /pdp
+11-27 18:41:13.639  5010  5086 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:13.639  5010  5086 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:41:13.639  5010  5086 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:13.639  5010  5086 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:13.639  5010  5086 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:13.639  5010  5086 E CPWIRE  : X-Signature: 1a3e800752439308cddc0e56d0070d31c18d53a5d15c52b69b4b8799828df0ee
+11-27 18:41:13.639  5010  5086 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:13.639  5010  5086 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:13.639  5010  5086 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:41:13.639  5010  5086 E CPWIRE  : Connection: Keep-Alive
+11-27 18:41:13.639  5010  5086 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:41:13.639  5010  5086 E CPWIRE  : traceparent: 00-ef467abee4b5953a65bdaab61fb3dbee-76bc4e1e4fe7a3f0-00
+11-27 18:41:13.639  5010  5086 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1NzcyNDczNjM5JmM0PThFZUZCN0hIdy9TR0tnTzVnT1J4R2NOMXo2Mkh1dDRVdHVvdEtzK0s1b3ZqZ0lwS1FRRm1sMm1uQzcveWtSVzdtRnF3MmpqUUNXdEJFVThiV0k4UWVrbkpVeHpPL1ZRZUtqYkQ0MXhkZlpaT1J3YVpvczBNU0YyL2JQMDJMazhCS2p4a3lXYkhmNjM5SDRtT2FlQ2VkM0FJSEphVG1INE1mYzJCJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUUwOWZ5K1ZJdDJrY215N1VoV2FZaCs1ZXNaUW9OMXpza2JyL0REejVhVnQ0NDlvWDRiK1VnSE1iN0J5UmpzR0pvL2lyNzRlSE8yaUZYNGZ6dkd3TDBnZz09JmM4PTFrOGU2Mm85NyZjOT05OSZzMT1Kb05QcDJlQWhJUzFqdXM5TkdpZENZdVlaWGUzQ1FodXczV3RwbVFUZDR3PSZzMj0xLjEuMCZzMz1RTzFVSjg0cFZJbz0mczY9QVZuQnhjbUp5cnY1S0h1QVJSK0YxVWliY0c1VEgzK01QQmNOZ1FSNjJzcDZYTm9KSUsyekREUzI5aG1sSWtCSXZXS1NhcUl1RlBNbXNQQjhBcGNObnVvPQ==
+11-27 18:41:13.647  5010  5010 I liteav  : [I][11-27/18:41:13.647+9.0][5010,5010][log_jni.cc:30]ProcessLifecycleOwner: update activity to com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity@4681bd7
+11-27 18:41:13.677  5010  5010 E ConstraintLayout: layout_constraintWidth_default="wrap" is deprecated.
+11-27 18:41:13.677  5010  5010 E ConstraintLayout: Use layout_width="WRAP_CONTENT" and layout_constrainedWidth="true" instead.
+11-27 18:41:13.678  5010  5010 E ThemeUtils: View class com.airbnb.lottie.LottieAnimationView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:41:13.679  5010  5010 E ThemeUtils: View class com.coupang.mobile.commonui.rds.animation.AnimatedTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:41:13.692  5010 26709 W LOTTIE  : Lottie doesn't support layer effects. If you are using them for  fills, strokes, trim paths etc. then try adding them directly as contents  in your shape. Found: []
+11-27 18:41:13.701  5010  5010 E ThemeUtils: View class com.coupang.mobile.rds.parts.Dropdown is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:41:13.706  5010  5010 E ThemeUtils: View class com.coupang.mobile.domain.sdp.presentation.view.widget.translatefeedback.ClearableEditText is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:41:13.720   559  4680 D BufferPoolAccessor2.0: bufferpool2 0xb400007da424e4d8 : 4(96000 size) total buffers - 1(24000 size) used buffers - 80903/80907 (recycle/alloc) - 67/80905 (fetch/transfer)
+11-27 18:41:13.773  5010  5010 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+11-27 18:41:13.776  5010  5010 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-27 18:41:13.776  5010  5010 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-27 18:41:13.777  5010  5010 I liteav  : [I][11-27/18:41:13.777+9.0][5010,5010][log_jni.cc:30]ProcessLifecycleOwner: update activity to com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity@4681bd7
+11-27 18:41:13.805   689  2764 D CoreBackPreview: Window{84a2252 u0 com.coupang.mobile/com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c8dd47f, mPriority=0, mIsAnimationCallback=false}
+11-27 18:41:13.839  5010  5010 W Glide   : Load failed for [null] with dimensions [348x348]
+11-27 18:41:13.839  5010  5010 W Glide   : class com.bumptech.glide.load.engine.GlideException: Received null model
+11-27 18:41:13.860  5010  5148 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-27 18:41:13.938  5010  5019 I .coupang.mobile: Background young concurrent copying GC freed 361863(13MB) AllocSpace objects, 1(20KB) LOS objects, 16% free, 71MB/85MB, paused 98us,23us total 101.360ms
+11-27 18:41:13.941   903   976 V WindowManagerShell: onTransitionReady android.os.BinderProxy@d190f54: {id=21 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{6e66825 u0 com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity)/@0xd01ae43 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{9db6e2d u0 com.coupang.mobile/.activity.SplashActivity)/@0x7a1ccc0 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+11-27 18:41:13.941   903   976 V WindowManagerShell: Playing animation for (#21)android.os.BinderProxy@d190f54@0
+11-27 18:41:13.941   903   976 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@36b6dba
+11-27 18:41:13.942   689   707 I ActivityTaskManager: Displayed com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity for user 0: +414ms
+11-27 18:41:13.942   903   976 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@808946b
+11-27 18:41:13.942   903   976 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@ea1fbc8
+11-27 18:41:13.943   903   976 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@a5f5461
+11-27 18:41:13.943   689   707 V WindowManager: Sent Transition #21 createdAt=11-27 18:41:13.511 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=47 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.coupang.mobile/.activity.SplashActivity } baseActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.home.presentation.view.MainActivity} topActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity} origActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.activity.SplashActivity} realActivity=ComponentInfo{com.coupang.mobile/com.coupang.mobile.domain.home.presentation.view.MainActivity} numActivities=2 lastActiveTime=2177039 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{eadaf74 Task{1cdcf62 #47 type=standard A=10195:com.coupang.mobile}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{15ba9aa com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-27 18:41:13.943   689   707 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-27 18:41:13.943   903   976 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-27 18:41:13.943   689   707 V WindowManager:     info={id=21 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{6e66825 u0 com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity)/@0x85c5c4c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{9db6e2d u0 com.coupang.mobile/.activity.SplashActivity)/@0x333c93c sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+11-27 18:41:13.943   903   976 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@a52ab86
+11-27 18:41:13.944   903   976 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@51a0c47
+11-27 18:41:13.944   903   976 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@1bf0c74
+11-27 18:41:13.944   903   976 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=21 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{6e66825 u0 com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity)/@0xd01ae43 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{9db6e2d u0 com.coupang.mobile/.activity.SplashActivity)/@0x7a1ccc0 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+11-27 18:41:13.944   903   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@cd5d7dd, appThread = android.app.IApplicationThread$Stub$Proxy@c06f52, debugName = LauncherToDream }}
+11-27 18:41:13.944   903   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f469223, appThread = android.app.IApplicationThread$Stub$Proxy@ba51320, debugName = QuickstepLaunchHome }}
+11-27 18:41:13.944   903   976 V WindowManagerShell:  Delegate animation for #21 to null
+11-27 18:41:13.944   903   976 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@9dbd59d
+11-27 18:41:13.944   903   976 V WindowManagerShell: start default transition animation, info = {id=21 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{6e66825 u0 com.coupang.mobile/.domain.sdp.presentation.view.ProductDetailActivity)/@0xd01ae43 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{9db6e2d u0 com.coupang.mobile/.activity.SplashActivity)/@0x7a1ccc0 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+11-27 18:41:13.956   903   976 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@9dbd59d
+11-27 18:41:13.991  5010  5010 W View    : requestLayout() improperly called by com.coupang.mobile.domain.sdp.business.webview.presentation.view.ProductDetailCommonWebView{e73aaa5 VFED..C.. ......I. 0,1124-1080,3398} during layout: running second layout pass
+11-27 18:41:14.025  5010  5085 E CPNET   : REQ https://cmapi.coupang.com/v3/abtest/tracking
+11-27 18:41:14.025  5010  5085 E CPNET   : HDR X-Timestamp: 1795772473387
+11-27 18:41:14.025  5010  5085 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:14.025  5010  5085 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:14.025  5010  5085 E CPNET   : run-mode: production
+11-27 18:41:14.025  5010  5085 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:41:14.025  5010  5085 E CPNET   : x-cp-app-req-time: 1795772474004
+11-27 18:41:14.025  5010  5085 E CPNET   : x-view-name: /pdp
+11-27 18:41:14.025  5010  5085 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:14.025  5010  5085 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:41:14.025  5010  5085 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:14.025  5010  5085 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:14.025  5010  5085 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:14.025  5010  5085 E CPNET   : X-Signature: 82173eb0e40ec8d288a8142ea54d6667d625335ef6c5b93579f40dc4f8e0709b
+11-27 18:41:14.025  5010  5085 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:14.025  5010  5085 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:14.026  5010  5085 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/v3/abtest/tracking
+11-27 18:41:14.026  5010  5085 E CPWIRE  : WIRE POST https://cmapi.coupang.com/v3/abtest/tracking |HDR| X-Timestamp: 1795772473387
+11-27 18:41:14.026  5010  5085 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:14.026  5010  5085 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:14.026  5010  5085 E CPWIRE  : run-mode: production
+11-27 18:41:14.026  5010  5085 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:41:14.026  5010  5085 E CPWIRE  : x-cp-app-req-time: 1795772474004
+11-27 18:41:14.026  5010  5085 E CPWIRE  : x-view-name: /pdp
+11-27 18:41:14.026  5010  5085 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:14.026  5010  5085 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:41:14.026  5010  5085 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:14.026  5010  5085 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:14.026  5010  5085 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:14.026  5010  5085 E CPWIRE  : X-Signature: 82173eb0e40ec8d288a8142ea54d6667d625335ef6c5b93579f40dc4f8e0709b
+11-27 18:41:14.026  5010  5085 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:14.026  5010  5085 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:14.026  5010  5085 E CPWIRE  : Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+11-27 18:41:14.026  5010  5085 E CPWIRE  : Content-Length: 70
+11-27 18:41:14.026  5010  5085 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:41:14.026  5010  5085 E CPWIRE  : Connection: Keep-Alive
+11-27 18:41:14.026  5010  5085 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:41:14.026  5010  5085 E CPWIRE  : traceparent: 00-bdb27fefb2972d810635d0c7b20ce41e-2f6e174a90455df5-00
+11-27 18:41:14.026  5010  5085 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1NzcyNDc0MDI2JmM0PThFZUZCN0hIdy9TR0tnTzVnT1J4R2NOMXo2Mkh1dDRVdHVvdEtzK0s1b3ZqZ0lwS1FRRm1sMm1uQzcveWtSVzdtRnF3MmpqUUNXdEJFVThiV0k4UWVrbkpVeHpPL1ZRZUtqYkQ0MXhkZlpaT1J3YVpvczBNU0YyL2JQMDJMazhCS2p4a3lXYkhmNjM5SDRtT2FlQ2VkM0FJSEphVG1INE1mYzJCJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUUwOWZ5K1ZJdDJrY215N1VoV2FZaCs1ZXNaUW9OMXpza2JyL0REejVhVnQ0NDlvWDRiK1VnSE1iN0J5UmpzR0pvL2lyNzRlSE8yaUZYNGZ6dkd3TDBnZz09JmM4PTFrOGU2Mm9sYSZjOT0xMDAmczE9bkN1eHd1Z2tLcHVmUFBUL3MxSGxPanBROVpiZHVQMFJzMHBGc0JaUnBLST0mczI9MS4xLjAmczM9NnVxUXUrMm5hc2s9JnM2PUFaeWxpRFdiYjlqb1psM1dKeXgrUzB4OEhMNzlhQkg1SFlyMk1NcGd4bi9xTkxKaFNNWGJaRnkyOWhtbElrQkl2VEtyaDdzVHBzS09yWHJiOTN2UkNSOD0=
+11-27 18:41:14.037   689  4275 I ImeTracker: com.coupang.mobile:ca4631aa: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_STATE_HIDDEN_FORWARD_NAV
+11-27 18:41:14.037   689  4275 I ImeTracker: com.coupang.mobile:ca4631aa: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-27 18:41:14.038  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+11-27 18:41:14.042  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+11-27 18:41:14.042  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.coupang.mobile fieldId=0 fieldName=null extras=null}, false)
+11-27 18:41:14.043  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+11-27 18:41:14.044  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+11-27 18:41:14.144  5010  5083 E CPDUMP  : URL https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503 len=97
+11-27 18:41:14.144  5010  5083 E CPDUMP  : {"rand":"6DD70E31_33863425_1795772474346_203.236.3.235","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:41:14.145  5010  5083 E Volley  : [74] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503
+11-27 18:41:14.145  5010  5083 E CPNET   : REQ https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503
+11-27 18:41:14.146  5010  5083 E CPNET   : HDR X-Timestamp: 1795772472888
+11-27 18:41:14.146  5010  5083 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:14.146  5010  5083 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:14.146  5010  5083 E CPNET   : run-mode: production
+11-27 18:41:14.146  5010  5083 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:41:14.146  5010  5083 E CPNET   : baggage: enable-upstream-tti-info=true
+11-27 18:41:14.146  5010  5083 E CPNET   : x-cp-app-req-time: 1795772473504
+11-27 18:41:14.146  5010  5083 E CPNET   : x-view-name: /home
+11-27 18:41:14.146  5010  5083 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:14.146  5010  5083 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:41:14.146  5010  5083 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:14.146  5010  5083 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:14.146  5010  5083 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:14.146  5010  5083 E CPNET   : X-Signature: 77c9c7ba36c0b5ba1c1a8a8eea803af0fb6bff408a0927abb714ac5d7fe8282d
+11-27 18:41:14.146  5010  5083 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:14.146  5010  5083 E CPNET   : X-Trace-Ix-ID: 000001fa-e029-dd75-71ce-3d0347e4c0fe
+11-27 18:41:14.146  5010  5083 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:14.176  5010  5083 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503
+11-27 18:41:14.176   559  4681 D BufferPoolAccessor2.0: bufferpool2 0xb400007da4253128 : 2(7581600 size) total buffers - 1(3790800 size) used buffers - 6447/6494 (recycle/alloc) - 96/6494 (fetch/transfer)
+11-27 18:41:14.176  5010  5083 E CPWIRE  : WIRE GET https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503 |HDR| X-Timestamp: 1795772472888
+11-27 18:41:14.176  5010  5083 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:14.176  5010  5083 E CPWIRE  : run-mode: production
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:41:14.176  5010  5083 E CPWIRE  : baggage: enable-upstream-tti-info=true
+11-27 18:41:14.176  5010  5083 E CPWIRE  : x-cp-app-req-time: 1795772473504
+11-27 18:41:14.176  5010  5083 E CPWIRE  : x-view-name: /home
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-Signature: 77c9c7ba36c0b5ba1c1a8a8eea803af0fb6bff408a0927abb714ac5d7fe8282d
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:14.176  5010  5083 E CPWIRE  : X-Trace-Ix-ID: 000001fa-e029-dd75-71ce-3d0347e4c0fe
+11-27 18:41:14.176  5010  5083 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:14.176  5010  5083 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:41:14.176  5010  5083 E CPWIRE  : Connection: Keep-Alive
+11-27 18:41:14.176  5010  5083 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:41:14.176  5010  5083 E CPWIRE  : traceparent: 00-b6f60cb6517aa60ee27175215191316c-f15db21e488cb266-00
+11-27 18:41:14.176  5010  5083 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1NzcyNDc0MTc2JmM0PThFZUZCN0hIdy9TR0tnTzVnT1J4R2NOMXo2Mkh1dDRVdHVvdEtzK0s1b3ZqZ0lwS1FRRm1sMm1uQzcveWtSVzdtRnF3MmpqUUNXdEJFVThiV0k4UWVrbkpVeHpPL1ZRZUtqYkQ0MXhkZlpaT1J3YVpvczBNU0YyL2JQMDJMazhCS2p4a3lXYkhmNjM5SDRtT2FlQ2VkM0FJSEphVG1INE1mYzJCJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUUwOWZ5K1ZJdDJrY215N1VoV2FZaCs1ZXNaUW9OMXpza2JyL0REejVhVnQ0NDlvWDRiK1VnSE1iN0J5UmpzR0pvL2lyNzRlSE8yaUZYNGZ6dkd3TDBnZz09JmM4PTFrOGU2Mm9xMCZjOT0xMDEmczE9UExYNGZackV2Vm1lODlvRENKTTM5ZGlkU2xRZDZiNTZwTFVSSjFXcHAwVT0mczI9MS4xLjAmczM9UUk1T3RhZlFZZHc9JnM2PUFha0dlU1YvSzdGV2VNK2xUNkxFTUpXMUxIY0Q3NDBLeXBvZ3dsa1JrdUpxbnhuSzQyNXd6L2UyOWhtbElrQkl2Yng2VVFNZk0xK0VZbUpUYXpPcnNxOD0=
+11-27 18:41:14.263   903   976 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#21)android.os.BinderProxy@d190f54@0
+11-27 18:41:14.264   689   707 V WindowManager: Finish Transition #21: created at 11-27 18:41:13.511 collect-started=0.027ms request-sent=2.521ms started=5.56ms ready=22.442ms sent=424.657ms finished=752.332ms
+11-27 18:41:14.264   903   976 V WindowManagerShell: Track 0 became idle
+11-27 18:41:14.264   903   976 V WindowManagerShell: All active transition animations finished
+11-27 18:41:14.290  5010  5010 I liteav  : [I][11-27/18:41:14.290+9.0][5010,5010][log_jni.cc:30]ProcessLifecycleOwner: onActivityStopped, activity=com.coupang.mobile.domain.home.presentation.view.MainActivity@12881b9 mActivity=com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity@4681bd7
+11-27 18:41:14.348   903  1022 D EGL_emulation: app_time_stats: avg=107375.10ms min=29.12ms max=214721.08ms count=2
+11-27 18:41:14.408  5010  5086 E CPDUMP  : URL https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED len=97
+11-27 18:41:14.408  5010  5086 E CPDUMP  : {"rand":"5028F2C2_74528302_1795772474454_203.236.3.235","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:41:14.410  5010  5086 E Volley  : [77] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:41:14.410  5010  5086 E CPNET   : REQ https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:41:14.410  5010  5086 E CPNET   : HDR X-Timestamp: 1795772473021
+11-27 18:41:14.410  5010  5086 E CPNET   : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:14.410  5010  5086 E CPNET   : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:14.410  5010  5086 E CPNET   : run-mode: production
+11-27 18:41:14.410  5010  5086 E CPNET   : X-COUPANG-APP-REQUEST: true
+11-27 18:41:14.410  5010  5086 E CPNET   : x-cp-app-req-time: 1795772473637
+11-27 18:41:14.410  5010  5086 E CPNET   : x-view-name: /pdp
+11-27 18:41:14.410  5010  5086 E CPNET   : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:14.410  5010  5086 E CPNET   : X-COUPANG-APP-NAME: coupang
+11-27 18:41:14.410  5010  5086 E CPNET   : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:14.410  5010  5086 E CPNET   : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:14.410  5010  5086 E CPNET   : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:14.410  5010  5086 E CPNET   : X-Signature: 1a3e800752439308cddc0e56d0070d31c18d53a5d15c52b69b4b8799828df0ee
+11-27 18:41:14.410  5010  5086 E CPNET   : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:14.410  5010  5086 E CPNET   : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:14.412  5010  5086 E CPSIGPATH: SIGPATH host=cmapi.coupang.com path=/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:41:14.412  5010  5086 E CPWIRE  : WIRE GET https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED |HDR| X-Timestamp: 1795772473021
+11-27 18:41:14.412  5010  5086 E CPWIRE  : coupang-app: COUPANG|Android|14|9.5.1||dOgWV2zWTECJ7FDdehFPf4:APA91bHoeUeeLgex9nyDi8kl27fjhaYCVvAyw_ZVoGFEHgAXxJYlPggSEW0Jy644VANpo8qrFJ2PKbPM55lsuFYtXNGMJPJPMt6f2ywIXVV8fkTd-Gey67I|0a94f545-37f6-395a-8516-7a4dc23f4f6b|Y|sdk_gphone64_arm64|0a94f54537f6195a05167a4dc23f4f6b|747127f1-46c2-4694-983c-b6cc7a075523|XXHDPI|17957321862694735702306||0||wifi|-1|||Asia/Seoul|bb3a4f2e11934432ba024293798ad2b2c62d40ae||1080|440|-1|1.0|true
+11-27 18:41:14.412  5010  5086 E CPWIRE  : X-COUPANG-FONT-SCALE: 1.0
+11-27 18:41:14.412  5010  5086 E CPWIRE  : run-mode: production
+11-27 18:41:14.412  5010  5086 E CPWIRE  : X-COUPANG-APP-REQUEST: true
+11-27 18:41:14.412  5010  5086 E CPWIRE  : x-cp-app-req-time: 1795772473637
+11-27 18:41:14.412  5010  5086 E CPWIRE  : x-view-name: /pdp
+11-27 18:41:14.412  5010  5086 E CPWIRE  : X-COUPANG-TARGET-MARKET: KR
+11-27 18:41:14.412  5010  5086 E CPWIRE  : X-COUPANG-APP-NAME: coupang
+11-27 18:41:14.412  5010  5086 E CPWIRE  : X-CP-APP-ID: com.coupang.mobile
+11-27 18:41:14.412  5010  5086 E CPWIRE  : X-CMG-DCO: 1795747096000|392|1.0
+11-27 18:41:14.412  5010  5086 E CPWIRE  : X-COUPANG-ORIGIN-REGION: KR
+11-27 18:41:14.412  5010  5086 E CPWIRE  : X-Signature: 1a3e800752439308cddc0e56d0070d31c18d53a5d15c52b69b4b8799828df0ee
+11-27 18:41:14.412  5010  5086 E CPWIRE  : X-COUPANG-ACCEPT-LANGUAGE: en-US
+11-27 18:41:14.412  5010  5086 E CPWIRE  : User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; sdk_gphone64_arm64 Build/UE1A.230829.050)
+11-27 18:41:14.412  5010  5086 E CPWIRE  : Host: cmapi.coupang.com
+11-27 18:41:14.412  5010  5086 E CPWIRE  : Connection: Keep-Alive
+11-27 18:41:14.412  5010  5086 E CPWIRE  : Accept-Encoding: gzip
+11-27 18:41:14.412  5010  5086 E CPWIRE  : traceparent: 00-2b3d0f0d90ae564a8528ce6fe2e04f75-38a260723ee7caaf-00
+11-27 18:41:14.412  5010  5086 E CPWIRE  : x-cp-s: YzE9MSZjMj0xLjAuMSZjMz0xNzk1NzcyNDc0NDEyJmM0PThFZUZCN0hIdy9TR0tnTzVnT1J4R2NOMXo2Mkh1dDRVdHVvdEtzK0s1b3ZqZ0lwS1FRRm1sMm1uQzcveWtSVzdtRnF3MmpqUUNXdEJFVThiV0k4UWVrbkpVeHpPL1ZRZUtqYkQ0MXhkZlpaT1J3YVpvczBNU0YyL2JQMDJMazhCS2p4a3lXYkhmNjM5SDRtT2FlQ2VkM0FJSEphVG1INE1mYzJCJmM1PWNvbS5jb3VwYW5nLm1vYmlsZSZjNj05LjUuMSZjNz1NRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUUwOWZ5K1ZJdDJrY215N1VoV2FZaCs1ZXNaUW9OMXpza2JyL0REejVhVnQ0NDlvWDRiK1VnSE1iN0J5UmpzR0pvL2lyNzRlSE8yaUZYNGZ6dkd3TDBnZz09JmM4PTFrOGU2MnAxYyZjOT0xMDImczE9YVk1ejB1Q0RQQXZlUW5uQWE0b0FmL1JlbUcrOG9iRk01Sml3YkxlZmFNdz0mczI9MS4xLjAmczM9UU8xVUo4M0wvODg9JnM2PUFVV3JTZTVOY2Y0NitDM0YxNHU3SExuRmtHSVYvNitwekFWRDFQNkNKcEMzMUZLQnFDVTdoTHkyOWhtbElrQkl2YmJIbkFBeU5kZ0hUQXNVNUdaMDQ0Zz0=
+11-27 18:41:14.584  1554  1721 D PickerSyncController: syncAllMedia
+11-27 18:41:14.584  1554  1721 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+11-27 18:41:14.584  1554  1721 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+11-27 18:41:14.585  1554  1721 D PickerSyncController:    Latest ID/Gen=1407:67169a23-2ba9-438e-9b30-4824e0dfed87:external_primary/222
+11-27 18:41:14.585  1554  1721 D PickerSyncController:    Cached ID/Gen=1407:67169a23-2ba9-438e-9b30-4824e0dfed87:external_primary/215
+11-27 18:41:14.585  1554  1721 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=215, latest=Bundle[{last_media_sync_generation=222, media_collection_id=1407:67169a23-2ba9-438e-9b30-4824e0dfed87:external_primary}]}
+11-27 18:41:14.585  1554  1721 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+11-27 18:41:14.593  1554  1721 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=215}]. Result count: 1. Cursor count: 1
+11-27 18:41:14.602  1554  1721 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+11-27 18:41:14.604  1554  1721 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=215}]. Result count: 0. Cursor count: 0
+11-27 18:41:14.604  1554  1721 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+11-27 18:41:14.604  1554  1721 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+11-27 18:41:14.604  1554  1721 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+11-27 18:41:14.604  1554  1721 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+11-27 18:41:14.605  1554  1721 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+11-27 18:41:14.605  1554  1721 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+11-27 18:41:14.605  1554  1721 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+11-27 18:41:14.605  1554  1721 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+11-27 18:41:14.605  1554  1721 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+11-27 18:41:14.605  1554  1721 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+11-27 18:41:14.953  5010  5085 E CPDUMP  : URL https://cmapi.coupang.com/v3/abtest/tracking len=35
+11-27 18:41:14.953  5010  5085 E CPDUMP  : {"rCode":"RET0000","rMessage":"성공"}
+11-27 18:41:14.974  5010  5083 E CPDUMP  : URL https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503 len=97
+11-27 18:41:14.974  5010  5083 E CPDUMP  : {"rand":"D4418DF9_76196466_1795772475213_203.236.3.235","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:41:14.976  5010  5083 E Volley  : [74] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/endpoints/2333/sdp/v2/platform/products/9787204758?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406%3Ac3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&vendorItemId=96218951074&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&invalidPAC=USAGE_PROMOTION_PAC&wowSignupPageNotShowUntilMS=1795858873503&atfNudgeFrictionReductionEnabledTimestamp=1795858873503
+11-27 18:41:15.005  5010  5086 E CPDUMP  : URL https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED len=97
+11-27 18:41:15.006  5010  5086 E CPDUMP  : {"rand":"189C8A70_83151957_1795772475237_203.236.3.235","rCode":"RET9999","rMessage":"시스템 오류 발생"}
+11-27 18:41:15.006  5010  5086 E Volley  : [77] BasicNetwork.performRequest: Unexpected response code 403 for https://cmapi.coupang.com/modular/v1/pages/47/sdp-atf-ads/9787204758/0?searchId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&feedId=feed-3fd4e12d3b6a4452b699c0177d0f9cb5-1.33.406:c3_category_banner_v2&implicitLogging=B&sourceType=home_c3_category_banner_v2&sid=bb3a4f2e11934432ba024293798ad2b2c62d40ae&chromeVersion=113.0.5672.136&deliveryFeeToggleStatusFromPrevPage=false&unitPriceWithDeliveryFee=true&store=false&pvId=53521962&useNewAPIConvention=true&autoTranslateReview=true&vendorItemId=96218951074&responseType=FLATTENED
+11-27 18:41:15.011   689  1327 D CoreBackPreview: Window{a23d477 u0 com.coupang.mobile/com.coupang.mobile.domain.sdp.presentation.view.ProductDetailActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7713549, mPriority=0, mIsAnimationCallback=false}
+11-27 18:41:15.021  5010  5148 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-27 18:41:15.088  1390 26847 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+11-27 18:41:15.154   903  1022 D EGL_emulation: app_time_stats: avg=15103.64ms min=15103.64ms max=15103.64ms count=1
+11-27 18:41:15.357   903  1022 D EGL_emulation: app_time_stats: avg=7.57ms min=0.38ms max=117.77ms count=47
+11-27 18:41:15.482   903   903 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+11-27 18:41:15.688   903   903 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-27 18:41:16.148  5010 26976 D TrafficStats: tagSocket(181) with statsTag=0xffffffff, statsUid=-1
+11-27 18:41:16.372   903  1022 D EGL_emulation: app_time_stats: avg=9.06ms min=0.43ms max=30.07ms count=39
+11-27 18:41:16.510   456   633 I r_submix: out_standby()
+11-27 18:41:16.526   689  1647 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-27 18:41:17.646  4650  4674 D BufferPoolAccessor2.0: bufferpool2 0xb400006e818f0a08 : 5(19200 size) total buffers - 4(15360 size) used buffers - 81101/81106 (recycle/alloc) - 125/162203 (fetch/transfer)
+11-27 18:41:18.865   559  4680 D BufferPoolAccessor2.0: bufferpool2 0xb400007da424e4d8 : 4(96000 size) total buffers - 1(24000 size) used buffers - 81160/81164 (recycle/alloc) - 67/81162 (fetch/transfer)
+11-27 18:41:19.576   689  2764 W JobScheduler: Job didn't exist in JobStore: 9415573 #u0a153/1034 com.google.android.apps.photos/com.google.android.libraries.social.mediamonitor.MediaMonitorJobSchedulerService
+11-27 18:41:19.584   689  4275 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-27 18:41:19.584   689  4275 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-27 18:41:19.613   689  4275 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-27 18:41:19.613   689  4275 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-27 18:41:19.617  1795 26222 I XmpUtil : XMP parse: only JPEG file is supported
+11-27 18:41:19.626   689  4275 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-27 18:41:19.626   689  4275 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+11-27 18:41:21.565 27133 27133 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-27 18:41:21.567  1554  6030 W MediaProvider: isAppCloneUserPair for user 0: false
+11-27 18:41:21.568 27133 27133 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-27 18:41:21.586   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-27 18:41:21.586 27133 27135 I Gralloc4: mapper 4.x is not supported
+--------- beginning of kernel
+11-27 18:41:21.589   161   161 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-27 18:41:21.650   689  4275 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+11-27 18:41:21.650   689  4275 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+11-27 18:41:21.652   689   707 I ActivityManager: Broadcast completed: result=0
+11-27 18:41:21.653  1554  2441 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+11-27 18:41:21.656  1554  2441 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+11-27 18:41:21.656  1390  2873 I UriTaskContentObserver: Throttling content uri change event for content://media/external/file/1000000045 [CONTEXT service_id=218 ]
+11-27 18:41:22.244  5010  5010 W Thread-37: type=1400 audit(0.0:3271): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532019 scontext=u:r:untrusted_app:s0:c195,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.coupang.mobile
+11-27 18:41:22.244  5010  5010 W Thread-37: type=1400 audit(0.0:3272): avc:  denied  { read } for  name="tcp6" dev="proc" ino=4026532102 scontext=u:r:untrusted_app:s0:c195,c256,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.coupang.mobile
+11-27 18:41:22.767  4650  4674 D BufferPoolAccessor2.0: bufferpool2 0xb400006e818f0a08 : 5(19200 size) total buffers - 4(15360 size) used buffers - 81357/81362 (recycle/alloc) - 126/162715 (fetch/transfer)
+11-27 18:41:22.891   559   901 D BufferPoolAccessor2.0: bufferpool2 0xb400007da4253128 : 2(7581600 size) total buffers - 0(0 size) used buffers - 6576/6623 (recycle/alloc) - 98/6623 (fetch/transfer)
+11-27 18:41:22.891   559   901 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+11-27 18:41:23.984   559  4680 D BufferPoolAccessor2.0: bufferpool2 0xb400007da424e4d8 : 4(96000 size) total buffers - 1(24000 size) used buffers - 81416/81420 (recycle/alloc) - 67/81418 (fetch/transfer)
+11-27 18:41:24.021  1390  1390 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+11-27 18:41:24.640   903   903 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-27 18:41:25.042  1390 18043 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 2188 [CONTEXT service_id=218 ]
+11-27 18:41:25.044  1390 18043 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 2188 [CONTEXT service_id=218 ]
+11-27 18:41:25.447   903   903 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled

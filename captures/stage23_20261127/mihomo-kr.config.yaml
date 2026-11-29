@@ -1,0 +1,49 @@
+mixed-port: 7899
+allow-lan: true
+bind-address: '*'
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9191
+proxies:
+- name: KR-mobile
+  type: http
+  server: mobile-as.quantumproxies.io
+  port: 8080
+  username: YTsGeyCBE-country-kr-type-mobile-sid-f040sl1mt9-ttl-10m
+  password: T6MWBI3gc
+- name: 韩国 cdn|电信高速|2倍率
+  type: vless
+  server: cdncdn.aikunapp.com
+  port: 443
+  uuid: 63a52b75-2636-4b6b-9d46-d610bc5ec9bf
+  alterId: 0
+  cipher: auto
+  udp: true
+  flow: null
+  tls: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  servername: 3263a89a2c67a2d4-sm-1.ilovecncertcc.bid
+  network: ws
+  ws-opts:
+    path: /3021/index
+    headers:
+      Host: sm-kr1.ilovecncertcc.bid
+- name: 韩国
+  type: anytls
+  server: krgc.aikunapp.com
+  port: 6001
+  password: 63a52b75-2636-4b6b-9d46-d610bc5ec9bf
+  udp: true
+  sni: s0.awsstatic.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+proxy-groups:
+- name: KR
+  type: select
+  proxies:
+  - KR-mobile
+  - 韩国 cdn|电信高速|2倍率
+  - 韩国
+rules:
+- MATCH,KR

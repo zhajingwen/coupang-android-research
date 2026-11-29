@@ -1,0 +1,24 @@
+本机硬件密钥证明实测 —— TEE RootOfTrust 直接揭穿伪造锁态
+时间：2026-11-26 20:05 (UTC+8)  设备：MI 8 / adb 9dddab12
+方法：自建最小探针 APK（com.probe.att，自签名 debuggable），AndroidKeyStore 生成 EC 密钥，
+     setAttestationChallenge("coupang-probe-20261126")，取证书链 leaf 的扩展 OID 1.3.6.1.4.1.11129.2.1.17。
+     工具链：brew openjdk27 + Android build-tools 35.0.0(aapt2/d8/apksigner/zipalign) + platform android-35（本轮新装）。
+
+证书链：default TEE 出 4 层链（真硬件证明）；StrongBox 不可用（MI8 无该芯片，预期）。
+KeyDescription 解析：
+  attestationSecurityLevel = ENUMERATED 01 = TrustedEnvironment(TEE)   ← 硬件签发，非软件
+  keymasterSecurityLevel   = ENUMERATED 01 = TEE
+  attestationChallenge     = "coupang-probe-20261126"                   ← 我们的 challenge，非回放
+  teeEnforced.RootOfTrust [704]:
+      verifiedBootKey   = D5A45BFFE65EF500725B4BC16E60BA39910D364324F702BE75ED825C1C78A50C
+      deviceLocked      = BOOLEAN 0            → FALSE（bootloader 实际未锁）
+      verifiedBootState = ENUMERATED 02        → Unverified / 橙（实际未验证启动）
+
+对照 getprop（被 ROM 伪造）：
+  ro.boot.flash.locked      = 1       (谎称已锁)   ⟂ 硬件证明 deviceLocked=false
+  ro.boot.verifiedbootstate = green=0 (谎称已验证) ⟂ 硬件证明 verifiedBootState=2(Unverified)
+
+结论：软件属性伪造成 green/locked，但 TEE 硬件证明（属性伪造碰不到）报出真实的"未锁 + Unverified"。
+这正是 Coupang libcdssdk.so 的 setAttestationChallenge 会读到的值 → 服务器据此拒绝高价值路由(SDP/搜索)=403。
+闭环在本机以非破坏方式完成；唯一未做的"403→200 行为翻转"需真锁态零售机（本机无法软件造出真锁态）。
+verifiedBootState 枚举：0=Verified(green) 1=SelfSigned(yellow) 2=Unverified(orange) 3=Failed(red)。

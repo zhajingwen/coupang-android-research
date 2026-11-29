@@ -1,0 +1,1 @@
+11-28 14:46:46.971  4940  5714 E CPHTTP  : 200||{"rCode":"RET0000","rMessage":"Success","rData":{"homeSectionList":[{"index":1,"footerType":"NONE","headerType":

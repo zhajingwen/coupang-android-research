@@ -1,0 +1,8 @@
+[ro.appcompat_override.ro.boot.verifiedbootstate]: [green]
+[ro.boot.flash.locked]: [1]
+[ro.boot.verifiedbootstate]: [green]
+[ro.build.fingerprint]: [Xiaomi/dipper/dipper:8.1.0/OPM1.171019.011/V9.5.5.0.OEAMIFA:user/release-keys]
+[ro.build.tags]: [release-keys]
+[ro.build.type]: [user]
+[ro.debuggable]: [0]
+[ro.lineage.device]: [dipper]

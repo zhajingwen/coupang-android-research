@@ -1,0 +1,83 @@
+{"m": "GET", "u": "/modular/v1/endpoints/13017/notice-popup-v2", "s": 200, "n": 40, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"Success\"}"}
+{"m": "POST", "u": "/modular/v1/endpoints/125724/searchbar", "s": 200, "n": 51, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"success\",\"rData\":{}}"}
+{"m": "GET", "u": "/modular/v1/endpoints/10057/first-review-nudging?firstReviewVisible=false&smallReviewVisible=false&incentiveRe", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "GET", "u": "/v3/cart/itemCount/withSubscribeCart?sid=bdda480cf51e40b5903ca3de03d900b0093aa771&sourceType=home&fetchAdditio", "s": 200, "n": 132, "b": "{\"sid\":\"bdda480cf51e40b5903ca3de03d900b0093aa771\",\"subCartItemCount\":\"0\",\"cartItemCount\":\"0\",\"rCode\":\"RET0000\",\"rMessage"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 469, "b": "[{\"success\":true,\"logId\":\"AaIR30GuB6bM+a+/JA7iiPHA\"},{\"success\":true,\"logId\":\"AaIR30GuqAx6hyRcnyY+ZhAz\"},{\"success\":true"}
+{"m": "GET", "u": "/modular/v1/endpoints/10099/promotion-header-nudging", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/5553/bottom/message-box-nudging?availableList=", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "POST", "u": "/api/v3/submit?appCode=coupang&market=KR", "s": 200, "n": 51, "b": "{\"success\":true,\"logId\":\"AaIR30h6M6DW/D5+y5JJGJZX\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12530/ff/v1/featureFlag/tracking?flag=SDPE-Search-Android-Disable-Ad-Banner&timestamps=1", "s": 200, "n": 53, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"SUCCESS\",\"rData\":true}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12730/search-home/banner", "s": 403, "n": 112, "b": "{\"rand\":\"B895CB5B_08147047_1795596177061_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/pages/43/search-home", "s": 403, "n": 112, "b": "{\"rand\":\"72391A00_57349361_1795596177096_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 521, "b": "[{\"success\":true,\"logId\":\"AaIR307+yMNJoqOP1fZ9tLeu\"},{\"success\":true,\"logId\":\"AaIR307+WjLioIg0VajWKUKs\"},{\"success\":true"}
+{"m": "POST", "u": "/v3/abtest/tracking", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "GET", "u": "/modular/v1/pages/43/search-home", "s": 403, "n": 112, "b": "{\"rand\":\"B30E1694_65648618_1795596177678_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12730/search-home/banner", "s": 403, "n": 112, "b": "{\"rand\":\"D719579C_96944761_1795596177668_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 157, "b": "[{\"success\":true,\"logId\":\"AaIR31HUDOm/Be+pU+nEzndF\"},{\"success\":true,\"logId\":\"AaIR31HUk65677tDC6+lr/iY\"},{\"success\":true"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=c", "s": 403, "n": 112, "b": "{\"rand\":\"348833A2_33183981_1795596179110_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=co", "s": 403, "n": 112, "b": "{\"rand\":\"825B17D2_00460121_1795596179130_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=coff", "s": 403, "n": 112, "b": "{\"rand\":\"FDB2F0AE_28499689_1795596179153_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=cof", "s": 403, "n": 112, "b": "{\"rand\":\"E3E29B95_76744228_1795596179161_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 157, "b": "[{\"success\":true,\"logId\":\"AaIR31WWAxTkZxLKDrEeb/+v\"},{\"success\":true,\"logId\":\"AaIR31WW/gg8ysEmKDr3++y9\"},{\"success\":true"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=c", "s": 403, "n": 112, "b": "{\"rand\":\"EA34358F_56267297_1795596179845_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=co", "s": 403, "n": 112, "b": "{\"rand\":\"8AEBCC2F_63011769_1795596179853_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=cof", "s": 403, "n": 112, "b": "{\"rand\":\"4D5615DE_81905443_1795596179870_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=coff", "s": 403, "n": 112, "b": "{\"rand\":\"91D4C582_59320319_1795596179876_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=coffee", "s": 403, "n": 112, "b": "{\"rand\":\"EB847BC0_74526888_1795596180723_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12994/v1/autocomplete?keyword=coffee", "s": 403, "n": 112, "b": "{\"rand\":\"E9D10F94_00988006_1795596181407_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "POST", "u": "/modular/v1/endpoints/12531/ff/v1/featureFlagList", "s": 200, "n": 167, "b": "{\"rCode\":\"RET0304\",\"rMessage\":\"No evaluation change on flags\",\"rData\":{\"time\":1795596417947,\"expiredFlagListCacheTimeMS\""}
+{"m": "GET", "u": "/v3/cart/itemCount/withSubscribeCart?sid=bdda480cf51e40b5903ca3de03d900b0093aa771&sourceType=home&fetchAdditio", "s": 200, "n": 132, "b": "{\"sid\":\"bdda480cf51e40b5903ca3de03d900b0093aa771\",\"subCartItemCount\":\"0\",\"cartItemCount\":\"0\",\"rCode\":\"RET0000\",\"rMessage"}
+{"m": "GET", "u": "/modular/v1/endpoints/10057/first-review-nudging?firstReviewVisible=false&smallReviewVisible=false&incentiveRe", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "POST", "u": "/modular/v1/endpoints/125724/searchbar", "s": 200, "n": 51, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"success\",\"rData\":{}}"}
+{"m": "POST", "u": "/v3/ablist", "s": 200, "n": 14870, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\",\"rData\":{\"time\":\"1795596540474\",\"hasFallbackOptions\":true,\"expiredABListCacheTime"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 469, "b": "[{\"success\":true,\"logId\":\"AaIR5NwPJ0S6jA/e2SkMEdwl\"},{\"success\":true,\"logId\":\"AaIR5NwPUADoBiGTE8xH6ZM8\"},{\"success\":true"}
+{"m": "GET", "u": "/modular/v1/endpoints/13017/notice-popup-v2", "s": 200, "n": 40, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"Success\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/10099/promotion-header-nudging", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/5553/bottom/message-box-nudging?availableList=", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "POST", "u": "/v3/abtest/tracking", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 157, "b": "[{\"success\":true,\"logId\":\"AaIR5N7lnfyO3e0doI9rjtet\"},{\"success\":true,\"logId\":\"AaIR5N7lwHqmTOHIVs5zwcGs\"},{\"success\":true"}
+{"m": "POST", "u": "/api/v3/submit?appCode=coupang&market=KR", "s": 200, "n": 51, "b": "{\"success\":true,\"logId\":\"AaIR5OQhQAQwBJPzE1mg4kv2\"}"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 209, "b": "[{\"success\":true,\"logId\":\"AaIR5PBfTPRG7G2ETEpFGyBb\"},{\"success\":true,\"logId\":\"AaIR5PBfu1AFvai7UObtz+rX\"},{\"success\":true"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 105, "b": "[{\"success\":true,\"logId\":\"AaIR5PJQG5oI/91z9CyoOc75\"},{\"success\":true,\"logId\":\"AaIR5PJQOe2L6JVuv4i9sI5c\"}]"}
+{"m": "POST", "u": "/v3/abtest/tracking", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "POST", "u": "/bulk-event", "s": 200, "n": 99, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"SUCCESS\",\"rData\":{\"totalCount\":2,\"failedCount\":0,\"failedEvents\":[]}}"}
+{"m": "POST", "u": "/bulk-event", "s": 200, "n": 99, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"SUCCESS\",\"rData\":{\"totalCount\":2,\"failedCount\":0,\"failedEvents\":[]}}"}
+{"m": "GET", "u": "/modular/v1/endpoints/112234/variable-templates?lastModifiedAt=1792550221000&nextPageKey=", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/12530/ff/v1/featureFlag/tracking?flag=FF-AMP-exception&timestamps=1795595940806", "s": 200, "n": 53, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"SUCCESS\",\"rData\":true}"}
+{"m": "POST", "u": "/bulk-event", "s": 200, "n": 99, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"SUCCESS\",\"rData\":{\"totalCount\":1,\"failedCount\":0,\"failedEvents\":[]}}"}
+{"m": "GET", "u": "/api/v1/markets", "s": 200, "n": 1165, "b": "{\n  \"version\": 202201191458,\n  \"markets\": [\n    {\n      \"market\": \"KR\",\n      \"currency\": \"KRW\",\n      \"timezone\": \"GMT+"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 209, "b": "[{\"success\":true,\"logId\":\"AaIR5ZZ69se1yiM6BftfZ7P5\"},{\"success\":true,\"logId\":\"AaIR5ZZ6/xRe3XVfHpxtXZT0\"},{\"success\":true"}
+{"m": "GET", "u": "/api/v1/markets", "s": 200, "n": 1165, "b": "{\n  \"version\": 202201191458,\n  \"markets\": [\n    {\n      \"market\": \"KR\",\n      \"currency\": \"KRW\",\n      \"timezone\": \"GMT+"}
+{"m": "HEAD", "u": "/", "s": 200, "n": 0, "b": ""}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 365, "b": "[{\"success\":true,\"logId\":\"AaIR5ZhaSPSywjfB8LGPNR6U\"},{\"success\":true,\"logId\":\"AaIR5Zha1PFx1BGexAyGqg06\"},{\"success\":true"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 157, "b": "[{\"success\":true,\"logId\":\"AaIR5ZnejjnwVXc72/Oose+r\"},{\"success\":true,\"logId\":\"AaIR5Zner6J0HIRq9BteAvmY\"},{\"success\":true"}
+{"m": "GET", "u": "/modular/v1/endpoints/112234/variable-templates?lastModifiedAt=1792550221000&nextPageKey=", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/112234/variable-templates?lastModifiedAt=1792550221000&nextPageKey=", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 105, "b": "[{\"success\":true,\"logId\":\"AaIR5afU0s3qQ1K03m/mb6Wq\"},{\"success\":true,\"logId\":\"AaIR5afU0BzcVMBcQ/XnN/81\"}]"}
+{"m": "POST", "u": "/api/v3/submit?appCode=coupang&market=KR", "s": 200, "n": 51, "b": "{\"success\":true,\"logId\":\"AaIR5btVRxX819yuMxT0B13r\"}"}
+{"m": "GET", "u": "/v3/intro?isSimpleCategory=true&executeType=N&sid=bdda480cf51e40b5903ca3de03d900b0093aa771", "s": 200, "n": 6346, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"Success\",\"rData\":{\"homeSectionList\":[{\"index\":1,\"footerType\":\"NONE\",\"headerType\":\"NONE\",\""}
+{"m": "POST", "u": "/v3/abtest/tracking", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "POST", "u": "/modular/v1/endpoints/12531/ff/v1/featureFlagList", "s": 200, "n": 60004, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"SUCCESS\",\"rData\":{\"time\":1795596613753,\"expiredFlagListCacheTimeMS\":2592000000,\"featureFl"}
+{"m": "POST", "u": "/v3/ablist", "s": 200, "n": 14870, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\",\"rData\":{\"time\":\"1795596614225\",\"hasFallbackOptions\":true,\"expiredABListCacheTime"}
+{"m": "POST", "u": "/modular/v1/pages/53/ad-info", "s": 200, "n": 530, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"Success\",\"rData\":{\"adInfoServerTime\":1795596615005,\"adInfoAddToCartInfo\":{\"maximumBuyForP"}
+{"m": "GET", "u": "/modular/v1/pages/32/home/main?apiCall=true", "s": 403, "n": 112, "b": "{\"rand\":\"731E62A7_75079896_1795596615013_62.164.143.252\",\"rCode\":\"RET9999\",\"rMessage\":\"시스템 오류 발생\"}"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 521, "b": "[{\"success\":true,\"logId\":\"AaIR5f1xiDkRLp4Sj65n39ty\"},{\"success\":true,\"logId\":\"AaIR5f1xu0Tep4rnncSfpo63\"},{\"success\":true"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 521, "b": "[{\"success\":true,\"logId\":\"AaIR5f3dHDrdvH8VOy7neIT8\"},{\"success\":true,\"logId\":\"AaIR5f3dec0uie84s+AlRYBL\"},{\"success\":true"}
+{"m": "POST", "u": "/modular/v1/endpoints/12953/m/c", "s": 200, "n": 5550, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\",\"rData\":\"4Ml3yewib+YWudqPphdfZVHLe5VpByEPmIjDgFKIQOMkqaaict7TG+T+jgtyFCXFbLTs+2Jh"}
+{"m": "GET", "u": "/modular/v1/endpoints/10099/promotion-header-nudging", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 521, "b": "[{\"success\":true,\"logId\":\"AaIR5f74TzlxmeqkCHhZ79xz\"},{\"success\":true,\"logId\":\"AaIR5f741dI9Vt5dYkVtDvmy\"},{\"success\":true"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 261, "b": "[{\"success\":true,\"logId\":\"AaIR5f8u7CVdn11qI7SI/yDf\"},{\"success\":true,\"logId\":\"AaIR5f8ux3h40XL1ywzNULCC\"},{\"success\":true"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 521, "b": "[{\"success\":true,\"logId\":\"AaIR5f+lnzGMb9TrOCrUppGZ\"},{\"success\":true,\"logId\":\"AaIR5f+ljxhUkq8eXFJEAs7x\"},{\"success\":true"}
+{"m": "GET", "u": "/modular/v1/endpoints/11041/main-lite-config?abOptions=", "s": 200, "n": 2347, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\",\"rData\":{\"expandLogoSymbol\":{\"url\":\"https://image.coupangcdn.com/image/badge/badg"}
+{"m": "POST", "u": "/api/v3/submit?appCode=coupang&market=KR", "s": 200, "n": 51, "b": "{\"success\":true,\"logId\":\"AaIR5gCbl1Qc3O2Vli+8ucri\"}"}
+{"m": "GET", "u": "/api/v1/markets", "s": 200, "n": 1165, "b": "{\n  \"version\": 202201191458,\n  \"markets\": [\n    {\n      \"market\": \"KR\",\n      \"currency\": \"KRW\",\n      \"timezone\": \"GMT+"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 209, "b": "[{\"success\":true,\"logId\":\"AaIR5gn68O2xIgqh2JpS7XC3\"},{\"success\":true,\"logId\":\"AaIR5gn6ymcZRK82EowZOIxh\"},{\"success\":true"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 157, "b": "[{\"success\":true,\"logId\":\"AaIR5gv5bhJOoqRPx4B6Gl5f\"},{\"success\":true,\"logId\":\"AaIR5gv5dyCUg2E/sMB9Xtgs\"},{\"success\":true"}
+{"m": "POST", "u": "/api/v3/submit?appCode=coupang&market=KR", "s": 200, "n": 51, "b": "{\"success\":true,\"logId\":\"AaIR5hEM5hEyKcUDN70x9p13\"}"}
+{"m": "GET", "u": "/api/v1/markets", "s": 200, "n": 1165, "b": "{\n  \"version\": 202201191458,\n  \"markets\": [\n    {\n      \"market\": \"KR\",\n      \"currency\": \"KRW\",\n      \"timezone\": \"GMT+"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 365, "b": "[{\"success\":true,\"logId\":\"AaIR5hw9nkvNqYjoXTMB36iO\"},{\"success\":true,\"logId\":\"AaIR5hw9ayW3F4VvxodN3O3R\"},{\"success\":true"}
+{"m": "HEAD", "u": "/", "s": 200, "n": 0, "b": ""}
+{"m": "GET", "u": "/modular/v1/endpoints/112234/variable-templates?lastModifiedAt=1792550221000&nextPageKey=", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "GET", "u": "/modular/v1/endpoints/112234/variable-templates?lastModifiedAt=1792550221000&nextPageKey=", "s": 200, "n": 39, "b": "{\"rCode\":\"RET0000\",\"rMessage\":\"성공\"}"}
+{"m": "POST", "u": "/api/v3/submit?appCode=coupang&market=KR", "s": 200, "n": 51, "b": "{\"success\":true,\"logId\":\"AaIR5iWJ3I3MQtA1NXwESvMw\"}"}
+{"m": "POST", "u": "/api/v3/bulksubmit?appCode=coupang&market=KR", "s": 200, "n": 105, "b": "[{\"success\":true,\"logId\":\"AaIR5iy+nzGc/eqRh17ql535\"},{\"success\":true,\"logId\":\"AaIR5iy+oJVu9FkmkRLHP8zo\"}]"}
